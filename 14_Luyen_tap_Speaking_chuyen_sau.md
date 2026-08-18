@@ -1,6 +1,15 @@
-# 14. Luyện tập Speaking chuyên sâu — Ngân hàng đề & Kịch bản mẫu B2/C
+# 14. Luyện tập Speaking chuyên sâu — Ngân hàng đề & Kịch bản mẫu B2/C (Cá nhân hóa: Đỗ Tuấn Phong / Thái Bình / Software Engineer)
 
-Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho cả 4 phần thi Speaking của APTIS ESOL**, đi kèm kịch bản nói mẫu đạt chuẩn **CEFR B2/C**, giúp bạn phát triển tư duy mở rộng ý, làm chủ thời gian và tránh tình trạng ngắc ngứ (hesitation).
+Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho cả 4 phần thi Speaking của APTIS ESOL**, được cá nhân hóa hoàn toàn theo hồ sơ thực tế của bạn (**Đỗ Tuấn Phong — Quê quán: Thái Bình — Nghề nghiệp: Software Engineer**). Kịch bản mẫu đạt chuẩn **CEFR B2/C**, giúp bạn phát huy tối đa thế mạnh chuyên môn, tư duy logic và phản xạ nói tự nhiên, lưu loát.
+
+---
+
+## 👤 HỒ SƠ CÁ NHÂN HÓA (SPEAKING PERSONA)
+
+* **Họ và tên**: Đỗ Tuấn Phong (Do Tuan Phong)
+* **Quê hương**: Thái Bình (quê lúa thanh bình ở đồng bằng sông Hồng, nổi tiếng với Chùa Keo, Bánh cáy, biển Diêm Điền, không khí trong lành, con người hiền hòa, mến khách).
+* **Nghề nghiệp**: Kỹ sư phần mềm (Software Engineer) — chuyên phát triển ứng dụng web, xây dựng kiến trúc hệ thống, viết code, tư duy thuật toán và giải quyết vấn đề kỹ thuật.
+* **Phong cách & Sở thích**: Tư duy logic, yêu thích công nghệ & AI, thích đạp xe rèn luyện sức khỏe, đọc sách khoa học/công nghệ, làm việc linh hoạt (Remote / Office / Café).
 
 ---
 
@@ -11,99 +20,99 @@ Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho 
 
 ---
 
-### Chủ đề 1: Công việc & Học tập (Work & Study)
+### Chủ đề 1: Công việc & Nghề nghiệp (Software Engineering)
 
 #### Câu 1: *Do you work or are you a student?*
-> Currently, I work as a digital marketing specialist for an e-commerce firm in Hanoi. I’ve been in this role for nearly three years, which involves managing online advertising campaigns and analyzing consumer behavior. Although the work environment can be fast-paced and demanding at times, I genuinely enjoy the creative freedom and problem-solving opportunities it offers.
+> Currently, I work as a Software Engineer for a technology company. My day-to-day responsibilities involve designing system architectures, writing clean code, and collaborating with cross-functional teams to build reliable web applications. Although programming requires intense concentration and analytical problem-solving, I find it incredibly rewarding to see our software solve real-world problems for users.
 
-#### Câu 2: *What do you like most about your current job or studies?*
-> What I appreciate most about my job is the supportive and collaborative culture among my colleagues. Whenever we tackle a tight deadline or a complex project, everyone steps in to brainstorm solutions together. Moreover, my company constantly offers professional development workshops, which helps me sharpen my skills continuously.
+#### Câu 2: *What do you like most about your current job?*
+> What I appreciate most about being a software engineer is the creative problem-solving aspect of coding. Whenever our team encounters a tricky bug or optimizes system performance, finding an elegant solution brings a huge sense of fulfillment. Moreover, the tech industry moves at a lightning pace, which allows me to continuously learn cutting-edge tools, frameworks, and AI technologies.
 
 #### Câu 3: *Do you prefer working alone or in a team?*
-> To be honest, it depends on the nature of the task. When it comes to in-depth research or writing reports, I prefer working independently because it allows me to concentrate without interruptions. However, for creative brainstorming and large-scale projects, teamwork is undeniably superior because diverse perspectives always yield innovative ideas.
+> As a developer, it really depends on the stage of the project. When I am writing complex algorithms or debugging, I prefer working independently with my noise-cancelling headphones on for deep focus. However, during sprint planning and architecture design, teamwork is indispensable because peer code reviews and brainstorming always yield superior software quality.
 
 #### Câu 4: *How do you think your career might change in the next five years?*
-> Looking ahead, I anticipate taking on a managerial role with greater leadership responsibilities. Furthermore, with the rapid advancement of artificial intelligence in marketing, I plan to master data analytics tools so that I can lead data-driven campaigns and stay competitive in the evolving job market.
+> In the next five years, I aspire to advance into a Lead Software Engineer or Technical Architect role. Furthermore, with the rapid rise of artificial intelligence in software development, I am actively integrating AI-assisted engineering tools into my workflow to build smarter, scalable applications and lead high-impact technical projects.
 
 ---
 
-### Chủ đề 2: Quê hương & Nơi sinh sống (Hometown & Living Area)
+### Chủ đề 2: Quê hương & Nơi sinh sống (Thái Bình & Living Space)
 
 #### Câu 5: *Tell me about your hometown.*
-> I was born and raised in Da Nang, a vibrant coastal city in central Vietnam. It is renowned for its pristine sandy beaches, such as My Khe, and iconic landmarks like the Dragon Bridge. What makes it special to me is the relaxed pace of life combined with friendly, hospitable locals and mouth-watering seafood.
+> I was born and raised in Thai Binh, a peaceful and picturesque province situated in the Red River Delta in northern Vietnam. It is famously known across the country as the land of endless golden paddy fields and historic cultural heritage, such as the ancient Keo Pagoda. What makes it special to me is the tranquil rural atmosphere, fresh air, and the warmth of the local community.
 
 #### Câu 6: *Has your hometown changed much over the past few years?*
-> Yes, it has undergone dramatic transformations recently. A decade ago, it was a relatively quiet town, but now modern skyscrapers, shopping malls, and upscale resorts have mushroomed along the coastline. While these developments have boosted the local economy significantly, traffic congestion during peak hours has become a noticeable drawback.
+> Yes, Thai Binh has witnessed remarkable economic development recently. While it still preserves its lush agricultural roots, modern industrial parks, well-paved highways, and new bridges have sprung up, significantly improving connectivity with major economic hubs like Hanoi and Hai Phong. These modernizations have created abundant job opportunities for local residents.
 
 #### Câu 7: *Do you prefer living in a house or an apartment?*
-> Personally, I have a strong preference for living in a modern apartment. High-rise apartments typically offer excellent 24/7 security, convenient on-site amenities like fitness centers and grocery stores, and panoramic views of the city. While houses provide more private space, maintaining a multi-story house requires far too much time and effort.
+> Personally, I have a strong preference for living in a modern apartment. High-rise apartments provide 24/7 security, convenient on-site amenities, and quiet surroundings that are ideal for remote software development work. While private houses offer more land, maintaining a multi-story house is far too time-consuming for a busy engineer like myself.
 
 #### Câu 8: *What is your favorite room in your home? Why?*
-> My favorite spot is undoubtedly my bedroom. It is my private sanctuary where I can unwind after a strenuous workday. I've set up a cozy reading corner with a comfortable armchair and warm lighting, where I spend my evenings listening to acoustic music and reading novels.
+> My favorite spot is definitely my home workstation in my bedroom. I've set up an ergonomic desk with dual monitors, a mechanical keyboard, and warm ambient lighting. It is not only a productive space where I write code during remote workdays, but also a cozy sanctuary where I read technical blogs and unwind with acoustic music in the evening.
 
 ---
 
-### Chủ đề 3: Sở thích & Thời gian rảnh (Leisure & Hobbies)
+### Chủ đề 3: Sở thích & Cân bằng cuộc sống (Hobbies & Leisure)
 
 #### Câu 9: *What do you usually do in your spare time?*
-> Whenever I have free time, I love immersing myself in outdoor activities, particularly cycling around the local lake. Engaging in physical exercise in the fresh air allows me to recharge my mental batteries after sitting behind a computer screen all week. Occasionally, I also meet up with close friends at coffee shops for casual chats.
+> Since my job requires sitting in front of computer screens for long hours, in my spare time I deliberately prioritize outdoor physical activities. I love cycling around the local park to get fresh air and boost my cardiovascular fitness. On weekends, I also enjoy meeting up with close friends at quiet coffee shops to discuss tech trends or just relax.
 
 #### Câu 10: *Do you have a hobby that you would like to take up in the future?*
-> I've always wanted to take up oil painting. I find the ability to capture emotions and landscapes on canvas truly fascinating. Although I haven't had the time to attend formal classes yet, I plan to enroll in a weekend beginner workshop next month to explore my artistic side.
+> In the near future, I would love to take up robotics and IoT programming as a hands-on hobby. Combining my software engineering background with physical hardware—like building smart home automation devices using microcontrollers—sounds like a fascinating way to blend creativity with practical engineering.
 
 #### Câu 11: *What kind of music do you enjoy listening to?*
-> My musical taste is quite eclectic, but I predominantly listen to indie pop and acoustic tracks. Their soothing melodies and meaningful lyrics help me concentrate while studying and relieve stress after work. Whenever I commute, having my headphones on with a relaxing playlist makes the journey much more pleasant.
+> My musical taste is quite versatile, but while coding, I almost exclusively listen to instrumental lo-fi beats or classical piano music. These soothing, lyric-free tracks help me maintain a state of deep mental flow and block out surrounding noise. When relaxing after work, I switch to acoustic and indie folk songs.
 
 #### Câu 12: *Do you prefer indoor or outdoor activities?*
-> Generally speaking, I lean towards outdoor activities. Being out in nature, whether it's hiking on a mountain trail or playing badminton in the park, makes me feel energetic and alive. However, on rainy or sweltering summer days, staying indoors to watch a documentary is equally enjoyable.
+> While I appreciate indoor activities like reading sci-fi novels or gaming, I generally lean towards outdoor pursuits on my days off. Spending time in nature, whether it's jogging on a scenic route or exploring the countryside on a bicycle, allows me to disconnect from digital notifications and recharge my mental batteries.
 
 ---
 
 ### Chủ đề 4: Ẩm thực & Thói quen ăn uống (Food & Dining)
 
 #### Câu 13: *Do you enjoy cooking? Why or why not?*
-> Yes, I find cooking to be a therapeutic and rewarding activity. Preparing a wholesome meal from fresh ingredients gives me a sense of creative control over what I consume. Moreover, hosting weekend dinners for my family and seeing them relish my home-cooked dishes brings me immense joy.
+> Yes, I actually find cooking to be a surprisingly therapeutic activity after a mentally taxing day of coding. Following a recipe and seasoning fresh ingredients is quite similar to algorithmic problem-solving, but with an immediate, delicious reward! Preparing nutritious, wholesome meals at home also keeps my energy levels sharp throughout the week.
 
-#### Câu 14: *What is a famous traditional dish in your country?*
-> Without a doubt, *Pho* is the quintessential Vietnamese dish. It is an aromatic noodle soup made with simmering beef bones, charred spices like star anise and cinnamon, and tender slices of meat. It is traditionally garnished with fresh herbs, lime, and chili, creating a harmonious and comforting flavor.
+#### Câu 14: *What is a famous traditional dish in your country or hometown?*
+> Beyond Vietnam’s iconic *Pho*, my home province Thai Binh is famous for *Banh Cay*—a delightful traditional sweet confection crafted from sticky rice, ginger, and roasted sesame seeds. Enjoying a slice of spicy-sweet *Banh Cay* accompanied by a cup of hot green tea during family gatherings is a cherished cultural tradition in my hometown.
 
 #### Câu 15: *Do you prefer eating out at restaurants or eating at home?*
-> On weekdays, I definitely prefer eating home-cooked meals because they are healthier, less oily, and more cost-effective. However, on special occasions or weekends, I enjoy dining out at authentic restaurants to sample international cuisines, such as Italian pasta or Japanese sushi, which are difficult to recreate at home.
+> On weekdays, I firmly prefer home-cooked meals because they are healthier, less oily, and allow me to maintain a balanced diet. However, on weekends or special occasions, I enjoy dining out at authentic restaurants to sample diverse international cuisines, such as Japanese sushi or Italian pizza, which are difficult to prepare at home.
 
-#### Câu 16: *Have your food preferences changed since you were a child?*
-> Definitely! When I was a child, I used to be an extremely picky eater and detested all kinds of green vegetables and bitter herbs. As I grew up and became more conscious of nutrition and well-being, I learned to appreciate plant-based dishes, salads, and dark leafy greens for their health benefits.
+#### Câu 16: *Have your food preferences changed since you were younger?*
+> Absolutely. During my university years, I used to rely heavily on fast food and sugary snacks due to tight project deadlines. Over time, as I became more conscious of personal health and cognitive performance, I shifted toward a cleaner diet rich in fresh vegetables, lean proteins, and plenty of water.
 
 ---
 
 ### Chủ đề 5: Du lịch & Thời tiết (Travel & Weather)
 
 #### Câu 17: *What is your favorite type of holiday?*
-> I am an avid fan of adventurous backpacking trips in mountainous regions. Escaping the hustle and bustle of urban life to explore pristine hiking trails, camp under the stars, and experience local ethnic cultures gives me a profound sense of freedom and broadened horizons.
+> My absolute favorite type of holiday is an adventurous road trip to mountainous regions like Ha Giang or Da Lat. Escaping the bustling concrete jungle to hike along misty trails, admire dramatic natural landscapes, and experience distinct ethnic cultures gives me a profound sense of rejuvenation.
 
 #### Câu 18: *Tell me about a memorable trip you took in the past.*
-> One unforgettable journey was my solo trip to the ancient town of Hoi An two years ago. I spent three peaceful days wandering through lantern-lit alleyways, tasting authentic street food, and cycling through tranquil rice paddies. The peaceful ambiance and warm hospitality of the locals left a lasting impression on me.
+> An unforgettable journey was my solo backpacking trip to the ancient town of Hoi An two years ago. As a software developer who rarely stepped away from laptops, spending four days cycling through peaceful lantern-lit alleys and tranquil paddy fields without checking work emails was truly liberating and refreshing.
 
 #### Câu 19: *What is your favorite season of the year?*
-> My favorite season is autumn. During this time, the weather is pleasantly mild and breezy, with clear blue skies, in stark contrast to the oppressive heat of summer. It is the perfect time for long strolls outdoors, admiring the changing leaves, and sipping hot coffee on pavement terraces.
+> My favorite season is autumn in northern Vietnam. The weather during this period is delightfully cool, crisp, and breezy with clear skies, which is a welcome relief after the sweltering humidity of summer. It is the perfect climate for outdoor workouts, weekend coffee strolls, and productive work.
 
 #### Câu 20: *How does rainy weather affect your mood?*
-> To be quite frank, continuous rainy days tend to make me feel somewhat lethargic and melancholic, especially when dark clouds block the sunlight. On the positive side, listening to the gentle patter of raindrops against the window while curling up with a cup of hot chocolate creates an undeniably cozy atmosphere for reading.
+> Continuous heavy rain can occasionally make me feel slightly sluggish if I need to travel outside. However, if I am working from home, a rainy day provides the ideal cozy ambiance. Listening to the rhythmic sound of raindrops while writing code with a hot mug of coffee creates an exceptionally focused and productive environment.
 
 ---
 
-### Chủ đề 6: Thói quen hàng ngày & Công nghệ (Daily Routine & Technology)
+### Chủ đề 6: Thói quen & Công nghệ (Routine & Tech Habits)
 
 #### Câu 21: *Are you a morning person or a night owl?*
-> I would definitely categorize myself as an early bird. I usually wake up around 6:00 AM because my mind is sharpest during the early morning hours. Accomplishing demanding tasks and doing some light stretching before the world gets noisy sets a positive and productive tone for my entire day.
+> Although many programmers are notorious for being night owls, I have trained myself to become an early bird. I usually wake up at 6:00 AM because my mind is freshest in the morning. Tackling complex programming challenges before regular office hours start gives me a tremendous sense of accomplishment.
 
-#### Câu 22: *How much time do you spend on your smartphone every day?*
-> On average, I spend around 3 to 4 hours on my smartphone daily. While a significant portion of that time is devoted to work communications, emails, and language learning apps, I must admit that I occasionally get caught scrolling mindlessly through social media feeds, which is a habit I am actively trying to curb.
+#### Câu 22: *How much time do you spend on digital devices each day?*
+> Given that I am a software engineer, I easily spend around 8 to 9 hours a day in front of screens for coding, testing, and technical documentation. Because of this heavy screen exposure, I strictly enforce a digital-free rule for at least one hour before bedtime to safeguard my sleep quality.
 
 #### Câu 23: *Do you prefer reading physical books or e-books?*
-> Although e-readers are incredibly lightweight and convenient for travel, I still have a nostalgic attachment to physical paper books. I love the tangible texture of the pages, the distinct smell of printed ink, and the absence of screen glare, which allows me to read for hours without eye strain.
+> For technical documentation and coding guides, I prefer digital formats because of instant searchability. However, when it comes to reading novels or philosophy, I still cherish physical books. Holding a tangible book provides a welcome break from digital screens and prevents eye fatigue.
 
 #### Câu 24: *What technological device could you not live without?*
-> My laptop is the one device I absolutely cannot do without. It serves as the primary hub for my entire professional career, academic research, and personal entertainment. From editing multimedia projects and coding to video calling family members abroad, it is an indispensable tool in my modern lifestyle.
+> Without a doubt, my high-performance laptop is the one device I cannot live without. It serves as my primary engineering workstation where I build software, collaborate with developers worldwide, and access global knowledge repositories. Without it, both my professional career and continuous learning would grind to a halt.
 
 ---
 
@@ -116,117 +125,114 @@ Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho 
 * **Bức ảnh**: Một người trẻ tuổi đang ngồi trước máy tính xách tay trong một quán cà phê hiện đại có nhiều cây xanh và ánh sáng tự nhiên.
 
 #### Câu 1 (Mô tả tranh): *Describe what you see in the picture.*
-> In the center of the image, I can see a young woman sitting alone at a wooden table in what appears to be a trendy, modern coffee shop. She is intensely focused on her open laptop screen, typing with one hand while holding a white ceramic coffee mug with the other. In the foreground, there are some scattered notebooks and a smartphone. The background features floor-to-ceiling glass windows that allow abundant natural sunlight to illuminate the space, alongside lush potted plants hanging from the ceiling. Overall, the atmosphere strikes me as calm, productive, and comfortable.
+> In the center of the image, I can see a young professional sitting alone at a wooden table in what appears to be a trendy, modern coffee shop. She is intensely focused on her open laptop screen, typing with one hand while holding a white ceramic coffee mug with the other. In the foreground, there are some scattered notebooks and a smartphone. The background features floor-to-ceiling glass windows that allow abundant natural sunlight to illuminate the space, alongside lush potted plants hanging from the ceiling. Overall, the atmosphere strikes me as calm, productive, and comfortable.
 
-#### Câu 2 (Trải nghiệm cá nhân): *Tell me about a time you worked or studied outside your home.*
-> Just last weekend, when my neighborhood experienced a temporary power outage, I packed my laptop and headed to a local café to complete an urgent report. At first, I was worried that the background music and chatter might distract me. However, the gentle ambient hum actually stimulated my concentration, and the aroma of roasted coffee kept me energized. I ended up finishing my assignment two hours ahead of schedule, which was a pleasant surprise.
+#### Câu 2 (Trải nghiệm cá nhân - Persona Phong): *Tell me about a time you worked or studied outside your home.*
+> As a software engineer with a flexible hybrid working policy, I frequently take my laptop to local specialty coffee shops when I need a fresh burst of creativity. Just last week, while refactoring a complex software module, I spent an entire morning at a garden café in my neighborhood. The gentle ambient murmur and aromatic roasted coffee helped me break through a mental block and resolve the bug far quicker than sitting at my usual desk.
 
 #### Câu 3 (Quan điểm chung): *Why do you think working from cafés has become so popular among young professionals?*
-> In my view, the popularity of working in cafés stems primarily from the desire for flexibility and a change of scenery. Working within the same four walls at home can quickly lead to monotony, isolation, and mental fatigue. Cafés provide a refreshing blend of independence and subtle social energy. Furthermore, the aesthetic interior design, reliable high-speed Wi-Fi, and access to quality beverages create an inspiring environment that boosts creative thinking and productivity for remote workers and freelancers.
+> In my view, the rising popularity of working from cafés stems from the modern workforce's desire for autonomy and mental stimulation. Confining oneself to an office cubicle or home bedroom all week can breed monotony and creative fatigue. Cafés offer a harmonious blend of independence and vibrant ambient energy. With high-speed Wi-Fi, aesthetic interiors, and quality beverages, they provide an inspiring third space that sparks innovation for knowledge workers.
 
 ---
 
 ### BỘ ĐỀ PART 2 — SET 2: BỮA CƠM GIA ĐÌNH ĐẦM ẤM
 
-* **Bức ảnh**: Một gia đình ba thế hệ (ông bà, bố mẹ, hai con nhỏ) đang quây quần bên bàn ăn tối ngập tràn món ăn, tất cả đều đang cười tươi.
+* **Bức ảnh**: Một gia đình ba thế hệ (ông bà, bố mẹ, hai con nhỏ) đang quây quần bên bàn ăn tối ngập tràn món ăn truyền thống.
 
 #### Câu 1 (Mô tả tranh): *Describe what you see in the picture.*
 > This photograph depicts a joyful multi-generational family gathering around a large dining table. In the center, there is an appetizing spread of home-cooked dishes, including roast chicken, steamed vegetables, and bowls of soup. An elderly couple, presumably the grandparents, are seated at the head of the table, smiling warmly as the mother serves food to a young boy. Everyone appears genuinely delighted and engaged in lively conversation. The soft, warm lighting in the dining room accentuates the cozy, harmonious, and loving atmosphere of the family reunion.
 
-#### Câu 2 (Trải nghiệm cá nhân): *Do you often have meals with your family? Tell me about a special family dinner.*
-> Due to our hectic work and study schedules, my family usually only manages to eat together during evening dinners. However, the most memorable family dinner I can recall was during the last Lunar New Year Eve. My siblings and I spent the entire afternoon helping our parents prepare traditional delicacies like sticky rice cakes and spring rolls. Sitting together around the table, reminiscing about childhood memories, and exchanging heartfelt wishes was truly heartwarming and priceless.
+#### Câu 2 (Trải nghiệm cá nhân - Persona Phong): *Do you often have meals with your family? Tell me about a special family dinner.*
+> Working in the tech industry means my weekdays are quite hectic, but I always make it a priority to return to my hometown Thai Binh during festivals to eat with my extended family. The most memorable meal was during last Lunar New Year Eve. My family gathered around a steaming hotpot, reminiscing about our childhood in the countryside and sharing aspirations for the new year. That profound sense of warmth and belonging is truly irreplaceable.
 
 #### Câu 3 (Quan điểm chung): *Do you think modern lifestyle is making it harder for families to eat together?*
-> Unfortunately, I strongly believe that modern life poses significant challenges to family mealtime. With the relentless pressure of long working hours, lengthy commutes, and heavy school workloads, family members often arrive home at different times and eat on the go. Furthermore, the ubiquitous presence of digital devices means that even when people sit at the same table, they frequently stare at their smartphone screens rather than conversing with each other, which gradually erodes family bonding.
+> Unfortunately, I strongly believe modern living poses significant threats to family mealtimes. Heavy workloads, demanding study schedules, and long commutes often force family members to eat irregularly and on the go. Even more concerning is the pervasive intrusion of smartphones; people frequently scroll through digital feeds during dinner instead of having meaningful conversations, which gradually weakens emotional bonds between generations.
 
 ---
 
 ### BỘ ĐỀ PART 2 — SET 3: GIẢI CHẠY MARATHON NGOÀI TRỜI
 
-* **Bức ảnh**: Một đoàn người chạy bộ đông đúc trong trang phục thể thao rực rỡ đang băng qua vạch xuất phát trên đại lộ thành phố vào buổi sáng sớm.
+* **Bức ảnh**: Một đoàn người chạy bộ trong trang phục thể thao rực rỡ đang băng qua vạch xuất phát trên đại lộ thành phố vào buổi sáng sớm.
 
 #### Câu 1 (Mô tả tranh): *Describe what you see in the picture.*
 > In the foreground of this dynamic photo, a diverse group of runners is enthusiastically crossing the starting line of a city marathon. They are dressed in brightly colored athletic gear, wearing numbered bibs pinned to their chests. In the background, tall urban buildings line the wide boulevard, and spectators are standing along the sidewalks waving banners and cheering. The morning sunlight casts long shadows on the road, and the participants' facial expressions reflect a mixture of sheer excitement, determination, and energy.
 
-#### Câu 2 (Trải nghiệm cá nhân): *Have you ever taken part in a sports event or competition?*
-> Yes, I actually participated in a 10-kilometer charity run in my city last October. Leading up to the event, I trained rigorously for three months by jogging four mornings a week. On the race day, the electric atmosphere generated by thousands of fellow runners and enthusiastic cheerleaders pushed me through the final grueling kilometers. Crossing the finish line and receiving the commemorative medal gave me an immense sense of personal triumph.
+#### Câu 2 (Trải nghiệm cá nhân - Persona Phong): *Have you ever taken part in a sports event or competition?*
+> Yes, I actually participated in a 10-kilometer community charity run last autumn. To prepare for the event, I established a disciplined training regimen, jogging four mornings a week before starting my software engineering work. Crossing that finish line under the cheer of enthusiastic spectators was exhilarating and proved to me that mental resilience and consistency can conquer any physical challenge.
 
 #### Câu 3 (Quan điểm chung): *Why do you think mass sporting events like marathons have gained such immense popularity?*
-> I believe mass sporting events have exploded in popularity because they fulfill both physical and psychological needs. On an individual level, training for a marathon provides a clear, tangible goal that encourages a healthier lifestyle and tests personal resilience. On a social level, these events foster a wonderful sense of community and collective achievement, uniting people from all walks of life under a shared passion, regardless of age or background.
+> I believe mass sporting events have surged in popularity because they satisfy both physical and social needs. On a personal level, completing a marathon offers a concrete goal that inspires healthy lifestyle transformations and tests mental grit. On a collective level, these events unite individuals from all walks of life under a shared passion, fostering an electric sense of camaraderie and communal triumph that modern sedentary workers deeply crave.
 
 ---
 
-### BỘ ĐỀ PART 2 — SET 4: LỚP HỌC TRỰC TUYẾN / HỘI THẢO
+### BỘ ĐỀ PART 2 — SET 4: LỚP HỌC TRỰC TUYẾN / PHÒNG THÍ NGHIỆM SỐ
 
-* **Bức ảnh**: Một nhóm học sinh đeo tai nghe đang ngồi trước máy tính trong phòng máy trường học, một giáo viên đang hướng dẫn qua màn hình máy chiếu.
+* **Bức ảnh**: Một nhóm học sinh đeo tai nghe đang ngồi trước máy tính trong phòng máy trường học, một giáo viên đang hướng dẫn qua màn hình tương tác.
 
 #### Câu 1 (Mô tả tranh): *Describe what you see in the picture.*
 > The photograph illustrates a modern computer laboratory where several students are attending an interactive digital lesson. In the foreground, a teenage student wearing a headset is attentively gazing at his monitor, which displays educational graphics. In the background, a female instructor stands beside a large interactive whiteboard, gesturing to explain a concept. The classroom is well-organized, with sleek desktop computers neatly arranged in rows. The students appear deeply engaged, creating a serious yet progressive learning environment.
 
-#### Câu 2 (Trải nghiệm cá nhân): *How do you usually use digital technology for your studies or self-improvement?*
-> I rely heavily on digital platforms for self-study on a daily basis. For instance, I regularly subscribe to online language learning platforms and watch educational lectures on Coursera and YouTube to enhance my professional knowledge. Whenever I encounter a challenging grammar point or complex vocabulary, online dictionaries and interactive quizzes provide immediate explanations and feedback, making my learning process far more efficient than traditional rote memorization.
+#### Câu 2 (Trải nghiệm cá nhân - Persona Phong): *How do you usually use digital technology for your studies or self-improvement?*
+> As a software engineer, continuous self-education via digital platforms is vital for my career progression. I actively utilize online learning portals like Coursera and GitHub to study advanced system architectures and cloud computing. Whenever I tackle unfamiliar programming languages or algorithmic paradigms, interactive developer communities and technical documentation provide instantaneous answers, making my learning process extraordinarily efficient.
 
 #### Câu 3 (Quan điểm chung): *What are the potential drawbacks of relying too much on computer-based learning?*
-> While computer-based learning offers unparalleled convenience and access to information, over-reliance on it carries notable downsides. Extended screen time can lead to digital eye strain, poor physical posture, and headaches. More importantly, excessive virtual learning can reduce spontaneous face-to-face social interactions, which are vital for developing interpersonal and communication skills among young learners.
+> While digital learning provides unprecedented access to global knowledge, over-dependence on it carries noticeable downsides. Excessive screen time inevitably causes physical ailments like eye fatigue and postural issues. More critically, purely virtual instruction risks diminishing interpersonal communication and collaborative soft skills, which are cultivated far more effectively through spontaneous face-to-face classroom interactions.
 
 ---
 
 ## PHẦN 3 — SO SÁNH 2 TRANH & ĐỐI CHIẾU (4 BỘ ĐỀ, 45 GIÂY/CÂU)
 
-> **Khung so sánh B2/C**: Không miêu tả riêng rẽ từng tranh. Hãy so sánh đan xen các khía cạnh:  
-> 1. *Điểm chung (Common theme)* $\to$ 2. *Tương phản chính (Main contrast)* $\to$ 3. *Ưu/Nhược điểm của mỗi bên (Pros & Cons)* $\to$ 4. *Quan điểm cá nhân (Personal reflection)*.
-
 ---
 
 ### BỘ ĐỀ PART 3 — SET 1: LỚP HỌC TRUYỀN THỐNG VS TỰ HỌC ONLINE
 
-* **Ảnh 1**: Lớp học trực tiếp truyền thống với giáo viên đứng trên bục giảng tương tác cùng đông đảo sinh viên.
-* **Ảnh 2**: Một người tự học tại nhà một mình trước màn hình laptop với tai nghe.
+* **Ảnh 1**: Giảng đường truyền thống với giảng viên và sinh viên tương tác trực tiếp.
+* **Ảnh 2**: Một người tự học qua màn hình máy tính xách tay tại nhà.
 
 #### Câu 1 (So sánh 2 tranh): *Compare the two pictures.*
-> Both images illustrate different modes of education in the modern era, but they depict contrasting learning environments. While the first picture portrays a lively, traditional classroom setting with direct peer collaboration and an instructor present, the second image highlights independent self-study via a laptop at home. The most striking difference lies in the level of social interaction and flexibility. In-person classes foster spontaneous discussions and immediate mentorship, whereas online learning offers unparalleled autonomy, allowing students to learn at their own pace without geographical boundaries.
+> Both images illustrate distinct educational paradigms in the modern era, highlighting contrasting learning environments. While the first picture portrays a lively traditional classroom emphasizing direct teacher mentorship and group discussions, the second image depicts autonomous self-study via a laptop at home. The most fundamental contrast lies in the balance between social interaction and flexibility. In-person lectures encourage immediate feedback and peer camaraderie, whereas online learning grants learners complete autonomy over their study timetable and geographical location.
 
-#### Câu 2 (Quan điểm/Lựa chọn): *Which learning method do you find more effective, and why?*
-> If I had to choose, I would favor a blended approach, though I lean slightly towards traditional in-person learning for foundational subjects. Physical classrooms provide a structured environment that minimizes household distractions and keeps students accountable. Furthermore, the opportunity to engage in spontaneous debates and build authentic connections with peers and professors creates a richer academic experience that virtual platforms still struggle to replicate fully.
+#### Câu 2 (Lựa chọn & Persona Phong): *Which learning method do you find more effective, and why?*
+> As an engineer who frequently learns new programming technologies, I personally favor a hybrid model with a strong tilt toward online self-study for technical topics. Digital platforms allow me to pause lectures, examine code samples at my own pace, and re-watch complex explanations. However, for collaborative workshops and leadership training, in-person classrooms remain superior because direct human interaction cannot be completely simulated online.
 
 ---
 
 ### BỘ ĐỀ PART 3 — SET 2: NHÀ HÀNG SANG TRỌNG VS NẤU ĂN TẠI NHÀ
 
-* **Ảnh 1**: Nhà hàng cao cấp (Fine dining) với ánh nến, người phục vụ mặc vest bưng đĩa ăn trang trí cầu kỳ.
-* **Ảnh 2**: Một nhóm bạn bè đang vui vẻ cùng nhau chuẩn bị nguyên liệu và nấu ăn trong căn bếp gia đình.
+* **Ảnh 1**: Nhà hàng Fine Dining cao cấp với bàn tiệc lộng lẫy và người phục vụ lịch thiệp.
+* **Ảnh 2**: Nhóm bạn bè thân thiết đang vui vẻ cùng nấu nướng trong gian bếp gia đình.
 
 #### Câu 1 (So sánh 2 tranh): *Compare the two pictures.*
-> Both photographs capture dining experiences, yet they represent contrasting atmospheres and lifestyles. In the first photo, we see a sophisticated fine-dining restaurant featuring formal attire, elegant table settings, and professional service. In sharp contrast, the second picture shows an informal, hands-on cooking session at home with friends laughing together. While dining out offers luxury, impeccable presentation, and total relaxation without dishwashing, home cooking promotes genuine bonding, creativity, and a much healthier, budget-friendly meal.
+> Both photographs capture dining experiences, yet they represent contrasting social atmospheres and values. In the first photo, we see a sophisticated fine-dining restaurant featuring formal attire, elegant table settings, and professional service. In sharp contrast, the second picture shows an informal, hands-on cooking session at home with friends laughing together. While dining out offers culinary artistry, convenience, and a lavish ambiance, home cooking fosters genuine emotional intimacy, creativity, and a much healthier, budget-conscious meal.
 
-#### Câu 2 (Quan điểm/Lựa chọn): *Which experience do you value more when celebrating a special occasion?*
-> Personally, for momentous milestones like anniversaries or business achievements, I would opt for a fine-dining restaurant to indulge in exquisite culinary creations and sophisticated ambiance. However, for casual birthdays or intimate get-togethers, I find home cooking infinitely more meaningful. The collective effort of chopping vegetables, seasoning dishes, and sharing laughter in the kitchen fosters a deeper emotional connection that no commercial restaurant can offer.
+#### Câu 2 (Lựa chọn & Persona Phong): *Which experience do you value more when celebrating a special occasion?*
+> For milestone professional achievements or formal anniversaries, I would choose a fine-dining restaurant to indulge in exquisite gastronomy and celebratory ambiance. However, for personal celebrations like birthdays, I find cooking at home with close friends from Thai Binh or fellow tech colleagues far more memorable. Collaborating in the kitchen and sharing authentic conversations creates lasting memories that no commercial establishment can replicate.
 
 ---
 
 ### BỘ ĐỀ PART 3 — SET 3: DU LỊCH TỰ TÚC (SOLO) VS DU LỊCH THEO TOUR
 
-* **Ảnh 1**: Một phượt thủ đeo balo lớn đứng trên đỉnh núi ngắm bản đồ một mình.
-* **Ảnh 2**: Một đoàn khách du lịch đang đi theo hướng dẫn viên cầm cờ tại một quảng trường di tích lịch sử.
+* **Ảnh 1**: Một phượt thủ đeo balo ngắm nhìn bản đồ trên đỉnh núi.
+* **Ảnh 2**: Một đoàn khách du lịch đông đúc đi theo hướng dẫn viên cầm cờ tại di tích lịch sử.
 
 #### Câu 1 (So sánh 2 tranh): *Compare the two pictures.*
-> Both pictures capture the joy of traveling, but they showcase two diametrically opposed travel styles. The first image depicts an adventurous solo backpacker navigating nature independently, whereas the second picture features an organized group tour led by a tour guide. The key difference centers on freedom versus convenience. Solo travel grants you total autonomy over your itinerary, pace, and spontaneous decisions, while guided tours eliminate logistical headaches like booking transport and tickets, providing structured historical insights at the cost of personal flexibility.
+> Both pictures capture the joy of traveling, but they showcase two diametrically opposed travel styles. The first image depicts an adventurous solo backpacker navigating nature independently, whereas the second picture features an organized group tour led by a tour guide. The key difference centers on freedom versus convenience. Solo travel grants total autonomy over your itinerary, pace, and spontaneous detours, while guided tours eliminate logistical headaches like booking transport and tickets, providing structured historical insights at the cost of personal flexibility.
 
-#### Câu 2 (Quan điểm/Lựa chọn): *What are the advantages and disadvantages of traveling in an organized tour?*
-> On the positive side, organized tours offer supreme convenience, safety, and stress-free logistics, making them ideal for elderly travelers or visiting destinations with severe language barriers. You also benefit from expert local knowledge. On the downside, group tours can feel exceedingly rigid and rushed, as you are bound to a strict timetable and forced to move along with dozens of strangers, leaving little room for spontaneous exploration or personal relaxation.
+#### Câu 2 (Lựa chọn & Persona Phong): *What are the advantages and disadvantages of traveling in an organized tour?*
+> On the positive side, guided tours offer unmatched convenience, safety, and stress-free logistics, making them ideal for visiting destinations with severe language barriers or traveling with elderly family members. On the downside, organized tours can feel exceedingly rigid and hurried, as travelers are bound to strict timetables and large crowds, leaving little room for spontaneous exploration or quiet personal reflection.
 
 ---
 
-### BỘ ĐỀ PART 3 — SET 4: CHỢ TRUYỀN THỐNG VS SÀN THƯƠNG MẠI ĐIỆN TỬ / TTTM
+### BỘ ĐỀ PART 3 — SET 4: CHỢ TRUYỀN THỐNG VS MUA SẮM ONLINE
 
-* **Ảnh 1**: Khu chợ truyền thống ngoài trời đông đúc, nhiều sạp rau củ quả tươi sống và người mua bán trả giá.
-* **Ảnh 2**: Một người đang thanh toán đơn hàng online trên ứng dụng điện thoại thông minh với giỏ hàng ảo.
+* **Ảnh 1**: Khu chợ truyền thống ngoài trời đông đúc với sạp rau củ tươi sống.
+* **Ảnh 2**: Một người đang thanh toán giỏ hàng trên ứng dụng mua sắm smartphone.
 
 #### Câu 1 (So sánh 2 tranh): *Compare the two pictures.*
-> Both images illustrate commerce and shopping behavior, yet they highlight the evolution from traditional trade to digital consumption. The first picture portrays a vibrant, bustling open-air market where customers physically inspect produce and interact directly with vendors. Conversely, the second picture displays a frictionless online shopping experience conducted on a mobile smartphone. While open markets offer sensory experiences, fresh local produce, and cultural charm, e-commerce provides unmatched 24/7 convenience, rapid price comparison, and doorstep delivery.
+> Both images illustrate commerce and consumer behavior, yet they highlight the transition from traditional trade to digital convenience. The first picture portrays a vibrant, bustling open-air market where shoppers physically inspect produce and converse directly with sellers. Conversely, the second picture displays a streamlined e-commerce experience on a smartphone. While traditional markets offer sensory richness, fresh local produce, and cultural charm, online shopping delivers unmatched 24/7 convenience, rapid price comparison, and doorstep delivery.
 
-#### Câu 2 (Quan điểm/Lựa chọn): *Do you think online shopping will eventually replace physical markets entirely?*
-> While online shopping will undoubtedly continue to dominate retail and dry goods, I am convinced that physical markets will never disappear completely. Beyond being mere points of transaction, traditional markets serve as vital cultural landmarks and community hubs where people experience authentic sensory connections and social interactions. For fresh perishables, many consumers still demand the ability to see, smell, and select items in person before purchasing.
+#### Câu 2 (Lựa chọn & Persona Phong): *Do you think online shopping will eventually replace physical markets entirely?*
+> Although e-commerce will continue to dominate electronics and packaged goods, I firmly believe traditional markets will never disappear completely. In places like my hometown Thai Binh, local markets are not just retail outlets—they are vibrant cultural hubs where communities connect and socialize. Furthermore, when purchasing fresh produce, many consumers will always prefer the tactile experience of inspecting items firsthand.
 
 ---
 
@@ -234,28 +240,28 @@ Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho 
 
 ---
 
-### BỘ ĐỀ PART 4 — SET 1: TRÍ TUỆ NHÂN TẠO & TƯƠNG LAI CÔNG VIỆC
+### BỘ ĐỀ PART 4 — SET 1: TRÍ TUỆ NHÂN TẠO & TƯƠNG LAI NGHỀ LẬP TRÌNH / LAO ĐỘNG
 
 #### 3 Câu hỏi:
 1. *How has artificial intelligence impacted your daily life or work recently?*
 2. *Do you think AI will replace human workers in the near future?*
 3. *What skills should young people develop to thrive in an AI-driven economy?*
 
-#### 📝 Dàn ý nháp trong 1 phút (Quick Notes):
-* **Q1 (Impact)**: ChatGPT / translation tools $\to$ speed up research, automate routine emails, boost productivity.
-* **Q2 (Job replacement)**: Mixed impact $\to$ repetitive tasks automated (data entry, simple coding), but creative/empathetic roles (counseling, strategic leadership) irreplaceable.
-* **Q3 (Future skills)**: Critical thinking, adaptability, emotional intelligence (EQ), AI literacy / prompt engineering.
+#### 📝 Dàn ý nháp trong 1 phút (Quick Notes - Persona Software Engineer Phong):
+* **Q1 (AI in daily work)**: AI coding assistants (GitHub Copilot/ChatGPT) $\to$ automate boilerplate code, accelerate debugging, boost engineering productivity.
+* **Q2 (Job displacement)**: Repetitive tasks automated, but system architecture, strategic reasoning, and ethical empathy cannot be automated.
+* **Q3 (Future skills)**: Critical thinking, architectural design, emotional intelligence (EQ), mastering human-AI collaboration.
 
 #### 🎙️ Kịch bản nói mẫu 2 phút (Chuẩn Band B2/C):
-> **Regarding the first question about how artificial intelligence has influenced my daily life**, I must say that tools like ChatGPT and intelligent search engines have fundamentally revolutionized my workflow. For example, when conducting market research, instead of spending hours sifting through countless search results, AI algorithms allow me to summarize lengthy reports and draft initial outlines in a matter of seconds, thereby boosting my overall productivity significantly.
+> **Regarding the first question about how artificial intelligence has influenced my professional life**, as a Software Engineer, AI tools like GitHub Copilot and large language models have fundamentally transformed my day-to-day workflow. Instead of spending hours writing repetitive boilerplate code or searching through extensive documentation, AI enables me to generate code prototypes in seconds and debug complex errors much faster. This allows me to dedicate more cognitive energy to high-level architectural design and creative problem-solving.
 > 
-> **Moving on to the contentious issue of whether AI will replace human workers**, my perspective is that while AI will inevitably render certain repetitive and administrative jobs obsolete—such as data entry or basic telemarketing—it will not cause widespread permanent unemployment. Rather than replacing humans outright, AI will act as a collaborative co-pilot. Roles requiring deep emotional empathy, ethical judgment, artistic nuance, and strategic leadership will remain uniquely human for the foreseeable future.
+> **Moving on to the pressing issue of whether AI will replace human workers**, my perspective is that AI will automate routine, repetitive tasks rather than replace human professionals outright. In the tech industry, while basic code generation is automated, synthesizing complex business requirements, ensuring software security, and making ethical judgments require human intuition and critical reasoning. Rather than substituting humans, AI serves as an empowering collaborative co-pilot.
 > 
-> **Finally, addressing the crucial question of what skills the youth should cultivate**, I strongly believe that technical coding alone is no longer sufficient. Young people must develop higher-order cognitive skills, particularly critical thinking, adaptability, and emotional intelligence. Learning how to effectively communicate with and prompt AI systems, combined with creative problem-solving, will ensure that future professionals thrive in this rapidly evolving digital landscape. In summary, embracing technology rather than fearing it is the key to future success.
+> **Finally, addressing the essential skills that the younger generation must cultivate**, I strongly believe that technical proficiency alone is no longer enough. Young individuals must develop higher-order capabilities, especially critical thinking, adaptability, and emotional intelligence. Learning how to effectively communicate with, prompt, and audit AI systems will distinguish top performers in this rapidly evolving economy. In conclusion, embracing AI as a powerful partner is the ultimate key to future career resilience.
 
 ---
 
-### BỘ ĐỀ PART 4 — SET 2: BẢO VỆ MÔI TRƯỜNG & RÁC THẢI NHỰA
+### BỘ ĐỀ PART 4 — SET 2: BẢO VỆ MÔI TRƯỜNG & RÁC THẢI ĐÔ THỊ
 
 #### 3 Câu hỏi:
 1. *What environmental problems are most severe in your area?*
@@ -263,16 +269,16 @@ Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho 
 3. *Should governments impose heavy taxes on single-use plastics and polluting corporations?*
 
 #### 📝 Dàn ý nháp trong 1 phút (Quick Notes):
-* **Q1 (Local problem)**: Urban air pollution (exhaust fumes) + single-use plastic waste choking waterways.
-* **Q2 (Individual action)**: 3Rs (Reduce, Reuse, Recycle) $\to$ tote bags, reusable tumblers, public transit / cycling.
-* **Q3 (Government policy)**: Absolutely yes $\to$ plastic tax shifts consumer habits + strict fines incentivize corporate green tech investment.
+* **Q1 (Local problem)**: Urban air quality degradation + plastic pollution clogging urban canals.
+* **Q2 (Individual action)**: 3Rs (Reduce, Reuse, Recycle) $\to$ reusable tumblers, cloth bags, public transit/cycling.
+* **Q3 (Government policy)**: Strict fiscal taxes on plastic manufacturing + incentives for green renewable tech.
 
 #### 🎙️ Kịch bản nói mẫu 2 phút (Chuẩn Band B2/C):
-> **To begin with the first question concerning the most pressing environmental challenges in my city**, I would highlight air pollution and the excessive proliferation of single-use plastic waste. Rapid urbanization and the exponential increase in private motorbikes and cars have severely degraded air quality. Furthermore, plastic bags and disposable beverage containers frequently clog municipal drainage systems, exacerbating localized flooding during monsoon seasons.
+> **To begin with the first question concerning environmental challenges in my region**, I would highlight vehicular air pollution and the excessive proliferation of single-use plastic waste. As urban centers expand rapidly, exhaust emissions from millions of motorbikes and cars have significantly degraded air quality. Furthermore, discarded plastic bags and packaging frequently clog drainage canals, which worsens localized flooding during rainy seasons.
 > 
-> **Turning to the second point regarding practical steps ordinary citizens can adopt**, I believe individual behavioral shifts can exert a massive cumulative impact. By strictly practicing the three Rs—Reduce, Reuse, and Recycle—we can significantly curtail waste. For instance, carrying reusable canvas bags for grocery shopping, bringing personal stainless-steel tumblers to coffee shops, and opting for public transit or bicycles whenever feasible are simple yet potent daily habits that protect our ecosystem.
+> **Turning to the second point regarding practical steps ordinary citizens can adopt**, I believe individual behavioral shifts exert a substantial cumulative impact. By strictly practicing the three Rs—Reduce, Reuse, and Recycle—we can curb daily waste. For example, carrying reusable fabric bags when grocery shopping, utilizing stainless-steel tumblers at coffee shops, and commuting by bicycle or electric transit are simple yet potent habits that reduce our ecological footprint.
 > 
-> **Lastly, in response to whether governments should enforce heavy taxation on polluting entities**, I firmly believe that rigorous fiscal policies are indispensable. Relying solely on voluntary consumer awareness is inadequate. Levying substantial taxes on single-use plastics will encourage manufacturers to transition towards biodegradable packaging materials. Simultaneously, imposing stringent environmental penalties on heavy-polluting industries will incentivize them to invest in clean, renewable energy sources. Ultimately, a synergy of strict legislation and grassroots civic action is essential to safeguard our planet.
+> **Lastly, in response to whether governments should enforce heavy taxation on polluting entities**, I firmly believe that rigorous fiscal policies are indispensable. Voluntary awareness alone is insufficient. Levying heavy taxes on single-use plastics will compel manufacturers to transition toward biodegradable materials. Simultaneously, enforcing stringent environmental fines on industrial polluters will incentivize investment in renewable energy. In summary, a synergy of strict legislation and grassroots civic action is essential to safeguard our planet.
 
 ---
 
@@ -283,17 +289,17 @@ Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho 
 2. *What do you personally do to maintain your mental well-being?*
 3. *Should companies introduce a 4-day workweek to improve employee work-life balance?*
 
-#### 📝 Dàn ý nháp trong 1 phút (Quick Notes):
-* **Q1 (Causes of stress)**: Hyper-connectivity (smartphones, 24/7 work emails), relentless competition, sedentary lifestyle, high cost of living.
-* **Q2 (Personal remedy)**: Digital detox on Sundays, regular aerobic exercise (jogging), quality sleep, journaling/mindfulness.
-* **Q3 (4-day workweek)**: Highly beneficial $\to$ boosts employee happiness, reduces burnout, studies show equal or higher productivity.
+#### 📝 Dàn ý nháp trong 1 phút (Quick Notes - Persona Phong):
+* **Q1 (Causes of stress)**: 24/7 digital connectivity, high work expectations, blurred work-life boundaries in tech/office jobs.
+* **Q2 (Personal remedy)**: Digital detox weekends, evening cycling, adequate sleep, spending time in Thai Binh countryside.
+* **Q3 (4-day workweek)**: Highly supported $\to$ boosts employee happiness, cuts burnout, proven equal or higher productivity.
 
 #### 🎙️ Kịch bản nói mẫu 2 phút (Chuẩn Band B2/C):
-> **Commencing with the first inquiry into why modern individuals face unprecedented levels of stress**, I believe the primary culprit is our hyper-connected lifestyle. The proliferation of digital devices has blurred the boundary between work and personal life, creating an unhealthy expectation that employees should be reachable around the clock. Coupled with soaring living costs and fierce workplace competition, this constant pressure frequently leads to severe chronic burnout.
+> **Commencing with the first inquiry into why modern individuals face unprecedented levels of stress**, I believe the primary culprit is our hyper-connected digital lifestyle. The constant influx of work emails and chat notifications on smartphones has severely blurred the boundary between professional and personal life. In demanding industries like software engineering, this relentless pressure to be available 24/7 frequently culminates in chronic burnout.
 > 
-> **Regarding my personal coping mechanisms for maintaining mental equilibrium**, I place great emphasis on establishing firm digital boundaries. Every weekend, I implement a partial digital detox by turning off work notifications. Furthermore, engaging in regular cardiovascular workouts—such as morning jogging in the park—triggers the release of endorphins, which naturally dissipates tension. Practicing mindfulness meditation and getting consistent eight-hour sleep cycles also keep my mind resilient.
+> **Regarding my personal coping mechanisms for maintaining mental equilibrium**, I establish firm digital boundaries. Every weekend, I implement a partial digital detox by muting work notifications. Furthermore, engaging in regular cardiovascular workouts—such as cycling outdoors or running in the park—triggers the release of endorphins, which naturally dissipates mental tension. Visiting my family in Thai Binh to enjoy the peaceful countryside also helps me reset mentally.
 > 
-> **Finally, addressing the proposal of implementing a four-day workweek**, I am a staunch advocate for this progressive reform. Real-world trials conducted in countries like the UK and Iceland have demonstrated that compressing the workweek does not diminish corporate output; on the contrary, well-rested employees exhibit heightened focus, creativity, and job satisfaction while taking fewer sick leaves. Having an extra day for rest, family bonding, and personal development would substantially elevate societal happiness and productivity overall.
+> **Finally, addressing the proposal of implementing a four-day workweek**, I am a staunch advocate for this progressive reform. Global trials in countries like the UK have demonstrated that compressing work hours does not diminish output; rather, well-rested employees exhibit heightened creativity, sharper focus, and greater loyalty. Having an extra day for rest, family bonding, and personal development would substantially elevate societal well-being and productivity overall.
 
 ---
 
@@ -304,69 +310,50 @@ Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho 
 2. *Is globalization causing young generations to forget traditional customs?*
 3. *How can modern education help preserve intangible cultural heritage?*
 
-#### 📝 Dàn ý nháp trong 1 phút (Quick Notes):
-* **Q1 (Traditional festival)**: Tet (Lunar New Year) $\to$ family reunion, honoring ancestors, spring renewal, wishing luck.
-* **Q2 (Globalization risk)**: Partially true $\to$ Western holidays (Halloween, Christmas) popular, but traditional values adapt rather than disappear.
-* **Q3 (Education role)**: Integrate folklore & local history into school curriculum + use interactive media/VR to engage youth.
+#### 📝 Dàn ý nháp trong 1 phút (Quick Notes - Persona Phong):
+* **Q1 (Traditional festival)**: Tet (Lunar New Year) + Keo Pagoda Festival in Thai Binh $\to$ honoring heritage, family reunions.
+* **Q2 (Globalization risk)**: Youngsters love Western holidays, but cultural values adapt dynamically rather than disappear.
+* **Q3 (Education role)**: Integrate folklore & interactive workshops in schools + leverage VR/AR tech to engage youth.
 
 #### 🎙️ Kịch bản nói mẫu 2 phút (Chuẩn Band B2/C):
-> **Starting with the first question regarding a pivotal traditional celebration**, the Lunar New Year, known locally as *Tet*, is undoubtedly the most sacred festival in Vietnamese culture. Beyond marking the arrival of spring, *Tet* serves as a profound occasion for family reunions. Dispersed relatives travel across the country to gather under one roof, pay homage to their ancestors through ceremonial offerings, and wish each other health and prosperity for the upcoming year.
+> **Starting with the first question regarding a pivotal traditional celebration**, the Lunar New Year, known locally as *Tet*, alongside our historic Keo Pagoda Festival in Thai Binh, holds profound cultural significance. Beyond celebrating the arrival of spring, these festivals serve as sacred occasions for family reunions. Dispersed relatives travel across the country to gather under one roof, pay homage to their ancestors, and strengthen intergenerational bonds.
 > 
-> **Moving on to the concern of whether globalization threatens traditional customs**, I would argue that it is a nuanced double-edged sword. It is undeniable that younger generations are increasingly enamored with global pop culture and Western festivities like Christmas or Halloween. However, this does not necessarily equate to cultural erasure. Instead, many youngsters are finding innovative ways to revitalize traditions, such as blending modern electronic music with folk instruments or wearing modernized traditional attire during national events.
+> **Moving on to the concern of whether globalization threatens traditional customs**, I would argue that it is a nuanced dynamic. While younger generations are undoubtedly enthusiastic about global pop culture and Western festivities like Christmas, this does not necessarily mean our cultural identity is eroding. Instead, young Vietnamese are finding creative ways to revitalize traditions, such as blending electronic music with traditional folk instruments or wearing modernized traditional costumes at major cultural events.
 > 
-> **Lastly, with respect to how educational institutions can safeguard intangible cultural heritage**, I firmly believe that schools must move beyond dry textbook recitations. Curricula should integrate experiential learning, such as inviting traditional artisans to conduct hands-on workshops in pottery, folk singing, or traditional culinary arts. Leveraging modern multimedia, such as virtual reality tours of historical monuments, can make cultural education captivating and relevant for tech-savvy youngsters. In conclusion, education is the ultimate bridge preserving our past while welcoming the future.
-
----
-
-## BẢNG TỔNG HỢP CỤM TỪ "CỨU CÁNH" KHI NÓI (FILLERS & DISCOURSE MARKERS)
-
-| Tình huống | Cụm từ cứu nguy (Tránh để im lặng chết) |
-|---|---|
-| **Cần 2–3 giây suy nghĩ** | *That is a rather intriguing question...*<br>*Well, to be quite candid, I haven’t given this much thought before, but I’d say...*<br>*Let me see... looking at this from a broader perspective...* |
-| **Chuyển sang câu hỏi tiếp theo (Part 4)** | *Moving on to the second issue regarding...*<br>*Turning now to the subsequent question concerning...*<br>*Finally, with regard to the future outlook of...* |
-| **Diễn đạt 2 mặt của một vấn đề** | *On the one hand, ... However, on the flip side, we must acknowledge that...*<br>*While there are undeniable merits to..., the drawbacks cannot be overlooked.* |
-| **Sắp hết giờ mà cần chốt lại** | *So, to wrap up my thoughts, I'd say...*<br>*All things considered, the key takeaway is that...* |
+> **Lastly, with respect to how educational institutions can safeguard cultural heritage**, I firmly believe schools must move beyond dry textbook recitations. Curricula should incorporate experiential workshops led by traditional folk artisans. Furthermore, leveraging modern digital media, such as virtual reality tours of historical sites, can make cultural education engaging and relevant for tech-savvy youngsters. In conclusion, combining modern technology with heritage education will ensure our traditions thrive for generations to come.
 
 ---
 
 ## PHẦN ĐỐI CHIẾU SPEAKING: BAND B1 VS BAND B2/C CHO CẢ 4 PART
 
-Để bạn hình dung rõ sự khác biệt về độ dài, độ trôi chảy, ngữ pháp và từ vựng giữa mức **B1** và mức **B2/C**, dưới đây là các cặp câu trả lời đối chiếu thực tế:
+Dưới đây là bảng đối chiếu trực quan câu trả lời theo đúng thông tin cá nhân của bạn:
 
-### 1. Part 1 (30 giây) — Câu hỏi: *What do you do in your free time?*
-* **Band B1 (Nói ngắn, từ vựng cơ bản ~15–20 giây)**:
-  > In my free time, I like listening to music and watching movies. I usually listen to pop music because it makes me happy. Sometimes I also go out with my friends at the weekend. We drink coffee and talk. I think it is very good to relax.
-  > 
-  > *Nhận xét B1*: Đạt yêu cầu, nói được ý chính nhưng câu ngắn, từ vựng quen thuộc (*like, happy, go out, very good*), thời gian nói chưa lấp đầy 30 giây.
-* **Band B2/C (Nói liên tục, cấu trúc phong phú ~28–30 giây)**:
-  > Whenever I have some spare time, I love immersing myself in outdoor activities, particularly cycling around the local lake. Engaging in regular physical exercise allows me to recharge my mental batteries after sitting behind a computer screen all week. Occasionally, I also meet up with close friends at coffee shops for casual catch-ups, which helps me unwind effectively.
+### 1. Part 1 (30 giây) — Câu hỏi: *What is your job?*
+* **Band B1 (Nói ngắn ~15 giây, từ vựng cơ bản)**:
+  > My name is Phong. I work as a software engineer in an IT company. My job is to write code and make websites for clients. I like my job because computers are interesting and my salary is good.
+* **Band B2/C (Nói liên tục 28–30 giây, cấu trúc phong phú)**:
+  > Currently, I work as a Software Engineer for a technology company. My day-to-day responsibilities involve designing system architectures, writing clean code, and collaborating with cross-functional teams to build reliable web applications. Although programming requires intense concentration, I find it incredibly rewarding to see our software solve real-world problems.
 
 ---
 
-### 2. Part 2 (45 giây) — Câu hỏi: *Describe the picture (Người làm việc trong quán cà phê)*
-* **Band B1 (Mô tả rời rạc, thiếu trật tự không gian)**:
-  > In the picture, I see a girl sitting in a coffee shop. She is using a laptop. On the table, there is a cup of coffee and some books. The coffee shop is very nice and clean. It has big windows and many green plants. She looks happy and she is working. I think this is a nice place.
-  > 
-  > *Nhận xét B1*: Sử dụng nhiều câu *There is / She is*, từ vựng đơn giản (*very nice, clean, happy*), thiếu liên từ nối và suy đoán cảm xúc.
-* **Band B2/C (Mô tả có lớp lang không gian, suy đoán và cảm nhận)**:
-  > In the center of the image, I can see a young woman sitting alone at a wooden table in what appears to be a trendy, modern coffee shop. She is intensely focused on her open laptop screen, typing with one hand while holding a white ceramic mug. In the foreground, there are some notebooks, while the background features floor-to-ceiling glass windows allowing abundant sunlight to enter. Overall, the atmosphere strikes me as calm, productive, and inviting.
+### 2. Part 1 (30 giây) — Câu hỏi: *Where are you from?*
+* **Band B1 (Nói ngắn ~15 giây)**:
+  > I am from Thai Binh province in Vietnam. It is a quiet place with lots of rice fields. The people there are very friendly and the food is delicious. I really like my hometown.
+* **Band B2/C (Nói đầy đủ 28–30 giây)**:
+  > I was born and raised in Thai Binh, a peaceful and picturesque province situated in the Red River Delta in northern Vietnam. It is famously known as the land of endless golden paddy fields and historic cultural heritage like Keo Pagoda. What makes it special to me is the tranquil rural atmosphere and the warmth of the local community.
 
 ---
 
-### 3. Part 3 (45 giây) — Câu hỏi: *Compare the two pictures (Lớp học truyền thống vs Học online)*
-* **Band B1 (Tả riêng từng tranh, so sánh yếu)**:
-  > In the first picture, there are many students in a classroom. The teacher is talking and students are listening. In the second picture, a person is learning at home with a laptop. I think learning in class is good because you have friends, but online learning is also good because it is convenient. Both pictures are about studying.
-  > 
-  > *Nhận xét B1*: Miêu tả tranh 1 rồi đến tranh 2, chưa dùng các liên từ so sánh đối lập nâng cao (*whereas, while, in sharp contrast to*).
-* **Band B2/C (So sánh đan xen các tiêu chí)**:
-  > Both images illustrate different modes of education, but they depict contrasting learning environments. While the first picture portrays a lively, traditional classroom setting with direct teacher mentorship and peer collaboration, the second image highlights independent self-study via a laptop at home. The most striking difference lies in flexibility and interaction. In-person classes offer spontaneous discussions, whereas online learning grants students total autonomy over their study pace.
+### 3. Part 2 (45 giây) — Mô tả tranh người làm việc ở quán cà phê
+* **Band B1**:
+  > In the picture, I see a girl sitting in a coffee shop with a laptop. She is drinking coffee and working. The coffee shop is very nice with many green plants and big windows. I think she is working hard because she looks focused.
+* **Band B2/C**:
+  > In the center of the image, I can see a young professional sitting alone at a wooden table in what appears to be a trendy, modern coffee shop. She is intensely focused on her open laptop screen, typing with one hand while holding a white ceramic coffee mug. The background features floor-to-ceiling glass windows allowing abundant natural light to enter. Overall, the atmosphere strikes me as calm, productive, and comfortable.
 
 ---
 
-### 4. Part 4 (2 phút) — Câu hỏi: *Will AI replace human jobs in the future?*
-* **Band B1 (Ý tưởng đơn giản, thiếu từ nối chuyển đoạn)**:
-  > In my opinion, AI is developing very fast today. I think AI will replace some jobs because robots and computers can work faster than humans and they don't get tired. For example, in factories, machines do everything now. However, I think some jobs cannot be replaced, like doctors or teachers, because they need to care about people. So humans and AI should work together.
-  > 
-  > *Nhận xét B1*: Nói được khoảng 50–60 giây rồi hết ý, vốn từ học thuật hạn chế.
-* **Band B2/C (Phát triển đa chiều, discourse markers mạch lạc, lấp đầy 2 phút)**:
-  > Moving on to the contentious issue of whether AI will replace human workers, my perspective is that while AI will inevitably render certain routine and administrative jobs obsolete—such as data entry or basic telemarketing—it will not cause widespread permanent unemployment. Rather than replacing humans outright, AI will act as a collaborative co-pilot. Occupations demanding deep emotional empathy, ethical judgment, and strategic leadership will remain uniquely human for the foreseeable future. Young professionals should therefore cultivate critical thinking and emotional intelligence to stay indispensable.
+### 4. Part 4 (2 phút) — AI và việc làm trong tương lai
+* **Band B1 (Nói ~50s rồi hết ý)**:
+  > In my opinion, AI is very popular now. As a programmer, I use AI to help me write code faster. I think AI will replace some simple jobs in the future because machines can work all day without getting tired. But human workers are still needed for difficult decisions.
+* **Band B2/C (Lập luận 2 phút mạch lạc, từ vựng kỹ thuật chuẩn xác)**:
+  > Regarding the impact of artificial intelligence, as a Software Engineer, AI tools have fundamentally transformed my workflow by automating boilerplate code and accelerating debugging. However, while routine tasks are automated, synthesizing complex business logic, ensuring system security, and making ethical judgments remain uniquely human capabilities. Young professionals should therefore master AI collaboration and cultivate critical thinking to stay competitive in the future economy.
