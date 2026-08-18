@@ -1,6 +1,6 @@
 # 13. Luyện tập Writing chuyên sâu — Đề thực chiến & Bài mẫu so sánh B1 vs B2/C
 
-Tài liệu này cung cấp **4 bộ đề Writing hoàn chỉnh** (chuẩn format 4 Task — 50 phút) kèm **bài mẫu so sánh chi tiết giữa Band B1 và Band B2/C**, giúp bạn hiểu rõ cách nâng cấp từ vựng, ngữ pháp và tư duy lập luận để đạt điểm cao.
+Tài liệu này cung cấp **4 bộ đề Writing hoàn chỉnh** (chuẩn format 4 Task — 50 phút) kèm **bài mẫu so sánh chi tiết giữa Band B1 và Band B2/C cho toàn bộ các Task 4a và 4b**, giúp bạn hiểu rõ cách nâng cấp từ vựng, ngữ pháp và tư duy lập luận để đạt điểm cao.
 
 ---
 
@@ -59,13 +59,13 @@ Bạn vừa đăng ký tham gia câu lạc bộ thể hình và sức khỏe **"
 #### Task 4: So sánh bài làm Band B1 vs Band B2/C
 
 #### Task 4a (Email cho bạn bè ~50 từ):
-* **Band B1 (Đạt yêu cầu cơ bản, từ vựng đơn giản)**:
+* **Band B1 (Đạt yêu cầu cơ bản, từ vựng đơn giản ~30–35đ)**:
   > Hi Nam,  
   > Did you see the club's email? I am really unhappy because the fee will go up by 25%. Also, they close the pool on weekends, but I only have free time on Saturday and Sunday. What do you think about this? Will you quit the club?  
   > Talk soon,  
   > Quan *(52 words)*
 
-* **Band B2/C (Tự nhiên, giàu cảm xúc, diễn đạt linh hoạt)**:
+* **Band B2/C (Tự nhiên, giàu cảm xúc, diễn đạt linh hoạt 45–50đ)**:
   > Hi Nam,  
   > Have you checked the latest club update? I'm honestly shocked that they're hiking the fees by 25%! Closing the pool at weekends is ridiculous since that's the only time we can actually swim. Are you thinking of cancelling your membership or complaining to management? Let me know your thoughts!  
   > Cheers,  
@@ -77,10 +77,15 @@ Bạn vừa đăng ký tham gia câu lạc bộ thể hình và sức khỏe **"
 
 * **Band B1 (Điểm ~30–35/50 — Cấu trúc đơn giản, còn rập khuôn)**:
   > Dear Club Manager,  
+  > 
   > I am writing to you regarding the recent email about the membership fee increase and the pool closure.  
+  > 
   > I was very surprised and disappointed when I read the news. A 25% price increase is too high for many members, especially students and young workers. Furthermore, closing the swimming pool on weekends is not good because most people work from Monday to Friday and can only use the pool on Saturday and Sunday. If you do this, many members will leave the club.  
+  > 
   > I would like to suggest that you only increase the fee by 10%. Also, you should do pool maintenance on Monday mornings instead of weekends.  
+  > 
   > I hope you will consider my suggestions. I look forward to hearing from you soon.  
+  > 
   > Yours sincerely,  
   > Quan Nguyen *(130 words)*
   >
@@ -159,27 +164,58 @@ Bạn tham gia câu lạc bộ nhiếp ảnh và nghệ thuật **"Creative Lens
 
 ---
 
-#### Task 4: Bài mẫu chuẩn Band B2/C
+#### Task 4: So sánh bài làm Band B1 vs Band B2/C
 
 #### Task 4a (Email cho bạn bè ~50 từ):
-> Hi Mai,  
-> Did you hear about the exhibition cancellation? I'm terribly gutted because I spent weeks editing my prints! An online gallery just doesn't feel the same. Why don't we print our favorite shots anyway and showcase them at a local café this weekend? Let me know if you're up for it!  
-> Best,  
-> Huy *(54 words)*
+* **Band B1 (Đạt yêu cầu cơ bản, từ vựng thông dụng ~30–35đ)**:
+  > Hi Mai,  
+  > Did you hear the news? The club cancelled our photography exhibition on Sunday and only puts photos online. I feel very sad because I worked very hard on my photos. Do you want to meet at a café this weekend and show our photos to each other? Let me know!  
+  > Best,  
+  > Huy *(52 words)*
+
+* **Band B2/C (Tự nhiên, sinh động, chuẩn văn phong bạn bè 45–50đ)**:
+  > Hi Mai,  
+  > Did you hear about the exhibition cancellation? I'm terribly gutted because I spent weeks editing my prints! An online gallery just doesn't feel the same. Why don't we print our favorite shots anyway and showcase them at a local café this weekend? Let me know if you're up for it!  
+  > Best,  
+  > Huy *(54 words)*
+
+---
 
 #### Task 4b (Email trang trọng 120–150 từ):
-> Dear Mr. Harrison,  
-> 
-> I am writing to express my profound disappointment regarding the cancellation of our Annual Spring Exhibition at the gallery and the sudden transition to a purely digital showcase.  
-> 
-> While I acknowledge the unforeseen venue difficulties, showcasing our work solely on the club website drastically undermines the artistic impact of our photography. Physical exhibitions allow artists to engage in meaningful dialogue with visitors, receive live feedback, and appreciate print textures—elements that no digital screen can replicate. Many participants have invested substantial time and resources preparing printed portfolios specifically for this event.  
-> 
-> Rather than settling for a virtual display, I strongly urge the committee to consider postponing the exhibition to next month or securing an alternative public space, such as the municipal community hall.  
-> 
-> Thank you for your consideration, and I look forward to your response.  
-> 
-> Yours sincerely,  
-> Huy Tran *(147 words)*
+
+* **Band B1 (Điểm ~30–35/50 — Câu đơn giản, từ vựng phổ thông)**:
+  > Dear Mr. Harrison,  
+  > 
+  > I am writing to you about the cancellation of the Spring Exhibition this Sunday.  
+  > 
+  > I was very disappointed when I heard that the exhibition was moved to the club website. An online exhibition is not good because people cannot see the real quality of the photos on a computer screen. Also, many club members spent a lot of money and time printing their pictures for the gallery.  
+  > 
+  > I would like to suggest that we do not cancel the exhibition. We can move the event to next month so that we have time to find another place, such as the community center.  
+  > 
+  > I hope you will consider my ideas and reply soon.  
+  > 
+  > Yours sincerely,  
+  > Huy Tran *(126 words)*
+  >
+  > *Nhận xét Band B1*: Đúng bố cục và nội dung, nhưng cấu trúc câu lặp đi lặp lại (*I am writing, I was very disappointed, An online exhibition is not good*), thiếu các liên từ và từ vựng trang trọng.
+
+* **Band B2/C (Điểm ~45–50/50 — Lập luận thuyết phục, từ vựng nghệ thuật chuyên sâu)**:
+  > Dear Mr. Harrison,  
+  > 
+  > I am writing to express my profound disappointment regarding the cancellation of our Annual Spring Exhibition at the gallery and the sudden transition to a purely digital showcase.  
+  > 
+  > While I acknowledge the unforeseen venue difficulties, showcasing our work solely on the club website drastically undermines the artistic impact of our photography. Physical exhibitions allow artists to engage in meaningful dialogue with visitors, receive live feedback, and appreciate print textures—elements that no digital screen can replicate. Many participants have invested substantial time and resources preparing printed portfolios specifically for this event.  
+  > 
+  > Rather than settling for a virtual display, I strongly urge the committee to consider postponing the exhibition to next month or securing an alternative public space, such as the municipal community hall.  
+  > 
+  > Thank you for your consideration, and I look forward to your response.  
+  > 
+  > Yours sincerely,  
+  > Huy Tran *(147 words)*
+  >
+  > *Điểm cộng Band B2/C*:
+  > - Cấu trúc phức và đối lập: *While I acknowledge..., showcasing our work solely on... drastically undermines...*
+  > - Từ vựng phong phú: *profound disappointment, digital showcase, engage in meaningful dialogue, print textures, settling for a virtual display, municipal community hall*.
 
 ---
 
@@ -235,31 +271,58 @@ Bạn là tình nguyện viên của dự án trồng cây xanh đô thị **"Gr
 
 ---
 
-#### Task 4: Bài mẫu chuẩn Band B2/C
+#### Task 4: So sánh bài làm Band B1 vs Band B2/C
 
 #### Task 4a (Email cho bạn bè ~50 từ):
-> Hi Linh,  
-> Have you heard the bad news? The council just slashed our project's budget, meaning no transport or watering trucks for the planting campaign. It's going to be exhausting, but let's team up! We can load the heavy shovels onto my truck on Saturday. What do you think?  
-> See you soon,  
-> Tuan *(54 words)*
+* **Band B1 (Đạt yêu cầu cơ bản, từ vựng thông dụng ~30–35đ)**:
+  > Hi Linh,  
+  > Did you hear about the council cutting our funding? We won't have watering trucks or transport for our tree planting project. It will be very hard work to carry everything by hand. Can we share my motorbike to carry the shovels on Saturday? Let me know!  
+  > See you,  
+  > Tuan *(51 words)*
+
+* **Band B2/C (Tự nhiên, lưu loát 45–50đ)**:
+  > Hi Linh,  
+  > Have you heard the bad news? The council just slashed our project's budget, meaning no transport or watering trucks for the planting campaign. It's going to be exhausting, but let's team up! We can load the heavy shovels onto my truck on Saturday. What do you think?  
+  > See you soon,  
+  > Tuan *(54 words)*
+
+---
 
 #### Task 4b (Email trang trọng 120–150 từ):
-> Dear Project Coordinator,  
-> 
-> I am writing to express my concern regarding the municipal council’s recent funding cuts, which directly eliminate our access to essential watering trucks and logistical transport.  
-> 
-> Not only will manual watering place an unreasonable physical strain on volunteers, but it may also compromise the survival rate of our newly planted saplings during hot weather. Expecting volunteers to transport heavy agricultural equipment individually is neither practical nor safe.  
-> 
-> To overcome this financial obstacle, I would like to propose launching an online crowdfunding campaign via social media to raise emergency funds for truck rentals. Furthermore, we could partner with local businesses by offering them eco-friendly sponsorship recognition in exchange for logistical assistance.  
-> 
-> I remain fully committed to our cause and look forward to hearing your thoughts on these alternatives.  
-> 
-> Yours sincerely,  
-> Tuan Do *(144 words)*
->
-> *Điểm sáng cấu trúc B2/C*:
-> - Đảo ngữ: *Not only will manual watering place an unreasonable physical strain..., but it may also compromise...*
-> - Từ vựng chủ đề: *eliminate our access, unreasonable physical strain, compromise the survival rate, financial obstacle, crowdfunding campaign, eco-friendly sponsorship recognition*.
+
+* **Band B1 (Điểm ~30–35/50 — Ngữ pháp đúng nhưng đơn giản)**:
+  > Dear Project Coordinator,  
+  > 
+  > I am writing to express my sadness about the city council cutting our budget for the tree planting campaign.  
+  > 
+  > Without transport and watering trucks, our work will be extremely difficult. Volunteers cannot carry heavy tools and water all the trees by hand, especially when the weather is hot. If we do not have enough water, many small trees will die, which is a waste of our time and effort.  
+  > 
+  > I would like to suggest that we start an online campaign on social media to ask the community for money. In addition, we can ask local businesses to sponsor trucks for us.  
+  > 
+  > I hope we can find a solution soon. I look forward to hearing from you.  
+  > 
+  > Yours sincerely,  
+  > Tuan Do *(130 words)*
+  >
+  > *Nhận xét Band B1*: Đủ các ý theo yêu cầu đề bài, nhưng lặp cấu trúc chủ ngữ + vị ngữ đơn giản (*Volunteers cannot, If we do not, I would like to*), từ vựng còn quen thuộc (*sadness, extremely difficult, small trees will die*).
+
+* **Band B2/C (Điểm ~45–50/50 — Ngữ pháp đảo ngữ, từ vựng dự án chuyên nghiệp)**:
+  > Dear Project Coordinator,  
+  > 
+  > I am writing to express my concern regarding the municipal council’s recent funding cuts, which directly eliminate our access to essential watering trucks and logistical transport.  
+  > 
+  > Not only will manual watering place an unreasonable physical strain on volunteers, but it may also compromise the survival rate of our newly planted saplings during hot weather. Expecting volunteers to transport heavy agricultural equipment individually is neither practical nor safe.  
+  > 
+  > To overcome this financial obstacle, I would like to propose launching an online crowdfunding campaign via social media to raise emergency funds for truck rentals. Furthermore, we could partner with local businesses by offering them eco-friendly sponsorship recognition in exchange for logistical assistance.  
+  > 
+  > I remain fully committed to our cause and look forward to hearing your thoughts on these alternatives.  
+  > 
+  > Yours sincerely,  
+  > Tuan Do *(144 words)*
+  >
+  > *Điểm cộng Band B2/C*:
+  > - Đảo ngữ: *Not only will manual watering place an unreasonable physical strain..., but it may also compromise...*
+  > - Từ vựng chủ đề: *eliminate our access, unreasonable physical strain, compromise the survival rate, financial obstacle, crowdfunding campaign, eco-friendly sponsorship recognition*.
 
 ---
 
@@ -315,27 +378,58 @@ Bạn là thành viên của câu lạc bộ sách và điện ảnh **"Global P
 
 ---
 
-#### Task 4: Bài mẫu chuẩn Band B2/C
+#### Task 4: So sánh bài làm Band B1 vs Band B2/C
 
 #### Task 4a (Email cho bạn bè ~50 từ):
-> Hi Lan,  
-> Have you heard that our club is moving all sessions to Zoom? Staring at a computer screen after a long workday sounds so dull! Why don't you come over to my apartment this Friday? We can watch the movie on my projector together and join the Zoom debate!  
-> Warmly,  
-> Chau *(53 words)*
+* **Band B1 (Đạt yêu cầu cơ bản, từ vựng thông dụng ~30–35đ)**:
+  > Hi Lan,  
+  > Did you know our book club will move all meetings to Zoom because the library is closed? I really hate looking at the computer screen after work. Do you want to come to my house this Friday to watch the film together and join Zoom? Let me know!  
+  > Best wishes,  
+  > Chau *(53 words)*
+
+* **Band B2/C (Tự nhiên, biểu cảm sinh động 45–50đ)**:
+  > Hi Lan,  
+  > Have you heard that our club is moving all sessions to Zoom? Staring at a computer screen after a long workday sounds so dull! Why don't you come over to my apartment this Friday? We can watch the movie on my projector together and join the Zoom debate!  
+  > Warmly,  
+  > Chau *(53 words)*
+
+---
 
 #### Task 4b (Email trang trọng 120–150 từ):
-> Dear Management Committee,  
-> 
-> I am writing to express my concern regarding the decision to transition all upcoming meetings and film screenings permanently onto Zoom following the library closure.  
-> 
-> While online sessions undeniably offer geographical convenience, virtual discussions often lack the spontaneous warmth and genuine camaraderie that characterize our in-person gatherings. Furthermore, watching cinematic masterpieces individually on laptop screens significantly diminishes the communal movie-watching experience that initially brought us together.  
-> 
-> Should the library remain inaccessible, I would like to propose that we explore alternative physical venues. We could partner with a local cultural café or rent a private co-working lounge on a bi-weekly basis. Even a hybrid model—alternating between virtual check-ins and monthly face-to-face meetups—would help preserve our club’s vibrant spirit.  
-> 
-> Thank you for your time and dedication. I look forward to hearing your perspective.  
-> 
-> Yours sincerely,  
-> Chau Nguyen *(146 words)*
+
+* **Band B1 (Điểm ~30–35/50 — Văn phong dễ hiểu, cấu trúc cơ bản)**:
+  > Dear Management Committee,  
+  > 
+  > I am writing to talk about the decision to move all club meetings and movie screenings to Zoom.  
+  > 
+  > Although meeting online is convenient, I think watching movies and discussing books on Zoom is not enjoyable. When we meet online, we cannot talk and interact with other members as easily as in person. Furthermore, watching great movies on small laptop screens makes the experience much less interesting.  
+  > 
+  > I would like to suggest that the club finds a new place to meet, such as a coffee shop or a shared office space. We could meet in person every two weeks.  
+  > 
+  > Thank you for reading my email. I look forward to your reply.  
+  > 
+  > Yours sincerely,  
+  > Chau Nguyen *(125 words)*
+  >
+  > *Nhận xét Band B1*: Thể hiện được quan điểm rõ ràng, cấu trúc mạch lạc nhưng thiếu các cấu trúc nâng cao (*I am writing to talk about...* thay vì *I am writing to express my concern regarding...*).
+
+* **Band B2/C (Điểm ~45–50/50 — Cấu trúc câu điều kiện đảo ngữ, từ vựng sắc sảo)**:
+  > Dear Management Committee,  
+  > 
+  > I am writing to express my concern regarding the decision to transition all upcoming meetings and film screenings permanently onto Zoom following the library closure.  
+  > 
+  > While online sessions undeniably offer geographical convenience, virtual discussions often lack the spontaneous warmth and genuine camaraderie that characterize our in-person gatherings. Furthermore, watching cinematic masterpieces individually on laptop screens significantly diminishes the communal movie-watching experience that initially brought us together.  
+  > 
+  > Should the library remain inaccessible, I would like to propose that we explore alternative physical venues. We could partner with a local cultural café or rent a private co-working lounge on a bi-weekly basis. Even a hybrid model—alternating between virtual check-ins and monthly face-to-face meetups—would help preserve our club’s vibrant spirit.  
+  > 
+  > Thank you for your time and dedication. I look forward to hearing your perspective.  
+  > 
+  > Yours sincerely,  
+  > Chau Nguyen *(146 words)*
+  >
+  > *Điểm cộng Band B2/C*:
+  > - Đảo ngữ câu điều kiện loại 1 trang trọng: *Should the library remain inaccessible, I would like to propose that...*
+  > - Từ vựng điện ảnh & hội nhóm: *transition permanently, spontaneous warmth, genuine camaraderie, cinematic masterpieces, diminishes the communal movie-watching experience, vibrant spirit*.
 
 ---
 

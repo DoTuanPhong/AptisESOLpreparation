@@ -326,3 +326,47 @@ Tài liệu này cung cấp **ngân hàng đề thực chiến toàn diện cho 
 | **Chuyển sang câu hỏi tiếp theo (Part 4)** | *Moving on to the second issue regarding...*<br>*Turning now to the subsequent question concerning...*<br>*Finally, with regard to the future outlook of...* |
 | **Diễn đạt 2 mặt của một vấn đề** | *On the one hand, ... However, on the flip side, we must acknowledge that...*<br>*While there are undeniable merits to..., the drawbacks cannot be overlooked.* |
 | **Sắp hết giờ mà cần chốt lại** | *So, to wrap up my thoughts, I'd say...*<br>*All things considered, the key takeaway is that...* |
+
+---
+
+## PHẦN ĐỐI CHIẾU SPEAKING: BAND B1 VS BAND B2/C CHO CẢ 4 PART
+
+Để bạn hình dung rõ sự khác biệt về độ dài, độ trôi chảy, ngữ pháp và từ vựng giữa mức **B1** và mức **B2/C**, dưới đây là các cặp câu trả lời đối chiếu thực tế:
+
+### 1. Part 1 (30 giây) — Câu hỏi: *What do you do in your free time?*
+* **Band B1 (Nói ngắn, từ vựng cơ bản ~15–20 giây)**:
+  > In my free time, I like listening to music and watching movies. I usually listen to pop music because it makes me happy. Sometimes I also go out with my friends at the weekend. We drink coffee and talk. I think it is very good to relax.
+  > 
+  > *Nhận xét B1*: Đạt yêu cầu, nói được ý chính nhưng câu ngắn, từ vựng quen thuộc (*like, happy, go out, very good*), thời gian nói chưa lấp đầy 30 giây.
+* **Band B2/C (Nói liên tục, cấu trúc phong phú ~28–30 giây)**:
+  > Whenever I have some spare time, I love immersing myself in outdoor activities, particularly cycling around the local lake. Engaging in regular physical exercise allows me to recharge my mental batteries after sitting behind a computer screen all week. Occasionally, I also meet up with close friends at coffee shops for casual catch-ups, which helps me unwind effectively.
+
+---
+
+### 2. Part 2 (45 giây) — Câu hỏi: *Describe the picture (Người làm việc trong quán cà phê)*
+* **Band B1 (Mô tả rời rạc, thiếu trật tự không gian)**:
+  > In the picture, I see a girl sitting in a coffee shop. She is using a laptop. On the table, there is a cup of coffee and some books. The coffee shop is very nice and clean. It has big windows and many green plants. She looks happy and she is working. I think this is a nice place.
+  > 
+  > *Nhận xét B1*: Sử dụng nhiều câu *There is / She is*, từ vựng đơn giản (*very nice, clean, happy*), thiếu liên từ nối và suy đoán cảm xúc.
+* **Band B2/C (Mô tả có lớp lang không gian, suy đoán và cảm nhận)**:
+  > In the center of the image, I can see a young woman sitting alone at a wooden table in what appears to be a trendy, modern coffee shop. She is intensely focused on her open laptop screen, typing with one hand while holding a white ceramic mug. In the foreground, there are some notebooks, while the background features floor-to-ceiling glass windows allowing abundant sunlight to enter. Overall, the atmosphere strikes me as calm, productive, and inviting.
+
+---
+
+### 3. Part 3 (45 giây) — Câu hỏi: *Compare the two pictures (Lớp học truyền thống vs Học online)*
+* **Band B1 (Tả riêng từng tranh, so sánh yếu)**:
+  > In the first picture, there are many students in a classroom. The teacher is talking and students are listening. In the second picture, a person is learning at home with a laptop. I think learning in class is good because you have friends, but online learning is also good because it is convenient. Both pictures are about studying.
+  > 
+  > *Nhận xét B1*: Miêu tả tranh 1 rồi đến tranh 2, chưa dùng các liên từ so sánh đối lập nâng cao (*whereas, while, in sharp contrast to*).
+* **Band B2/C (So sánh đan xen các tiêu chí)**:
+  > Both images illustrate different modes of education, but they depict contrasting learning environments. While the first picture portrays a lively, traditional classroom setting with direct teacher mentorship and peer collaboration, the second image highlights independent self-study via a laptop at home. The most striking difference lies in flexibility and interaction. In-person classes offer spontaneous discussions, whereas online learning grants students total autonomy over their study pace.
+
+---
+
+### 4. Part 4 (2 phút) — Câu hỏi: *Will AI replace human jobs in the future?*
+* **Band B1 (Ý tưởng đơn giản, thiếu từ nối chuyển đoạn)**:
+  > In my opinion, AI is developing very fast today. I think AI will replace some jobs because robots and computers can work faster than humans and they don't get tired. For example, in factories, machines do everything now. However, I think some jobs cannot be replaced, like doctors or teachers, because they need to care about people. So humans and AI should work together.
+  > 
+  > *Nhận xét B1*: Nói được khoảng 50–60 giây rồi hết ý, vốn từ học thuật hạn chế.
+* **Band B2/C (Phát triển đa chiều, discourse markers mạch lạc, lấp đầy 2 phút)**:
+  > Moving on to the contentious issue of whether AI will replace human workers, my perspective is that while AI will inevitably render certain routine and administrative jobs obsolete—such as data entry or basic telemarketing—it will not cause widespread permanent unemployment. Rather than replacing humans outright, AI will act as a collaborative co-pilot. Occupations demanding deep emotional empathy, ethical judgment, and strategic leadership will remain uniquely human for the foreseeable future. Young professionals should therefore cultivate critical thinking and emotional intelligence to stay indispensable.
