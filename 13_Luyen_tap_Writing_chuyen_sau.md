@@ -1,6 +1,6 @@
 # 13. Luyện tập Writing chuyên sâu — Đề thực chiến & Bài mẫu so sánh B1 vs B2/C
 
-Tài liệu này cung cấp **4 bộ đề Writing hoàn chỉnh** (chuẩn format 4 Task — 50 phút) kèm **bài mẫu so sánh chi tiết giữa Band B1 và Band B2/C cho toàn bộ các Task 4a và 4b**, giúp bạn hiểu rõ cách nâng cấp từ vựng, ngữ pháp và tư duy lập luận để đạt điểm cao.
+Tài liệu này cung cấp **4 bộ đề Writing hoàn chỉnh** (chuẩn format 4 Task — 50 phút) kèm **bài mẫu so sánh chi tiết giữa Band B1 và Band B2/C cho toàn bộ các Task (Task 2, Task 3, Task 4a và Task 4b)**, giúp bạn hiểu rõ từng nấc thang điểm số và cách nâng cấp từ vựng, ngữ pháp để đạt mức điểm tối đa.
 
 ---
 
@@ -42,17 +42,35 @@ Bạn vừa đăng ký tham gia câu lạc bộ thể hình và sức khỏe **"
 4. `None`
 5. `Social media recommendation`
 
-#### Task 2:
-* **Bài mẫu (27 từ)**:  
+---
+
+#### Task 2 (Câu hoàn chỉnh 20–30 từ):
+* **Band B1 (Đơn giản, đúng ngữ pháp — 24 từ)**:  
+  > I joined the club because I want to lose weight and be healthy. I plan to come here three times a week after work.
+* **Band B2/C (Từ vựng học thuật, cấu trúc phong phú — 27 từ)**:  
   > I decided to join the club to improve my cardiovascular health and reduce daily stress. I intend to work out three times a week, mainly doing cardio and strength training.
 
-#### Task 3:
-* **Tin nhắn 1 (Mark — 35 từ)**:  
-  > Hi Mark! I definitely prefer evening sessions. Exercising after finishing work helps me release tension and sleep much better at night. Morning workouts are great, but waking up at 5:00 AM is quite tough for me!
-* **Tin nhắn 2 (Chloe — 37 từ)**:  
-  > Hi Chloe! I completely understand your struggle. To maintain consistency, I usually set small, measurable goals and find a workout buddy. Tracking your progress on a fitness app also gives you a huge sense of accomplishment!
-* **Tin nhắn 3 (Liam — 36 từ)**:  
-  > Hi Liam! I am particularly excited about the HIIT classes because they offer efficient, high-intensity workouts. I have never tried Yoga before, but I would love to give it a shot to improve my flexibility.
+---
+
+#### Task 3 (Diễn đàn Chat — 30–40 từ/tin):
+
+* **Tin nhắn 1 (Mark — Sở thích tập sáng hay tối)**:
+  * **Band B1 (32 từ)**:  
+    > Hi Mark! I like evening workouts more than mornings. After a long workday, exercising helps me relax and sleep better. Waking up at 5:00 AM is too difficult for me!
+  * **Band B2/C (35 từ)**:  
+    > Hi Mark! I definitely prefer evening sessions. Exercising after finishing work helps me release tension and sleep much better at night. Morning workouts are great, but waking up at 5:00 AM is quite tough for me!
+
+* **Tin nhắn 2 (Chloe — Cách duy trì động lực)**:
+  * **Band B1 (33 từ)**:  
+    > Hi Chloe! I know it is hard to stay motivated. You should find a friend to go to the gym with you. Also, setting small goals every week helps you not give up easily!
+  * **Band B2/C (37 từ)**:  
+    > Hi Chloe! I completely understand your struggle. To maintain consistency, I usually set small, measurable goals and find a workout buddy. Tracking your progress on a fitness app also gives you a huge sense of accomplishment!
+
+* **Tin nhắn 3 (Liam — Lớp Yoga và HIIT)**:
+  * **Band B1 (32 từ)**:  
+    > Hi Liam! I am very interested in the HIIT class because I want to burn fat fast. I have never done Yoga before, but I think I will try it next month too!
+  * **Band B2/C (36 từ)**:  
+    > Hi Liam! I am particularly excited about the HIIT classes because they offer efficient, high-intensity workouts. I have never tried Yoga before, but I would love to give it a shot to improve my flexibility.
 
 ---
 
@@ -150,17 +168,35 @@ Bạn tham gia câu lạc bộ nhiếp ảnh và nghệ thuật **"Creative Lens
 4. `Adobe Lightroom`
 5. `Sunday afternoons`
 
-#### Task 2:
-* **Bài mẫu (26 từ)**:  
+---
+
+#### Task 2 (Câu hoàn chỉnh 20–30 từ):
+* **Band B1 (25 từ)**:  
+  > Last week I took a photo of the sunrise in Hoi An. The picture was very beautiful with golden sunlight on the river, so I really love it.
+* **Band B2/C (26 từ)**:  
   > Recently, I captured a sunrise over the ancient town of Hoi An. The warm golden reflection on the river made the shot exceptionally peaceful and memorable.
 
-#### Task 3:
-* **Tin 1 (Sophie — 35 từ)**:  
-  > Hi Sophie! Welcome! My key advice is to understand the exposure triangle: ISO, shutter speed, and aperture. Try shooting in aperture priority mode first before switching completely to full manual mode. Keep experimenting daily!
-* **Tin 2 (Adam — 36 từ)**:  
-  > Hi Adam! I definitely cast my vote for "Candid People Portraits". Capturing genuine human emotions and daily street life creates a much deeper emotional connection with viewers than static building facades ever could.
-* **Tin 3 (Grace — 34 từ)**:  
-  > Hi Grace! I think that is a fantastic initiative. Receiving constructive peer feedback helps us spot technical flaws easily. However, we should ensure members' copyright is respected and photos aren't downloaded without explicit permission.
+---
+
+#### Task 3 (Diễn đàn Chat — 30–40 từ/tin):
+
+* **Tin 1 (Sophie — Mẹo dùng máy ảnh manual)**:
+  * **Band B1 (32 từ)**:  
+    > Hi Sophie! You should learn about ISO, shutter speed, and aperture first. I suggest practicing in aperture mode before using full manual. Taking photos every day will make you improve very quickly!
+  * **Band B2/C (35 từ)**:  
+    > Hi Sophie! Welcome! My key advice is to understand the exposure triangle: ISO, shutter speed, and aperture. Try shooting in aperture priority mode first before switching completely to full manual mode. Keep experimenting daily!
+
+* **Tin 2 (Adam — Chọn chủ đề triển lãm)**:
+  * **Band B1 (33 từ)**:  
+    > Hi Adam! I vote for "Candid People Portraits". Pictures of people doing daily activities show real feelings and emotions, which makes the exhibition much more interesting than taking pictures of old buildings.
+  * **Band B2/C (36 từ)**:  
+    > Hi Adam! I definitely cast my vote for "Candid People Portraits". Capturing genuine human emotions and daily street life creates a much deeper emotional connection with viewers than static building facades ever could.
+
+* **Tin 3 (Grace — Chia sẻ file ảnh gốc lên Cloud)**:
+  * **Band B1 (32 từ)**:  
+    > Hi Grace! That is a good idea because other members can give useful advice on our photos. However, we must make sure people do not steal or download our photos without permission.
+  * **Band B2/C (34 từ)**:  
+    > Hi Grace! I think that is a fantastic initiative. Receiving constructive peer feedback helps us spot technical flaws easily. However, we should ensure members' copyright is respected and photos aren't downloaded without explicit permission.
 
 ---
 
@@ -257,17 +293,35 @@ Bạn là tình nguyện viên của dự án trồng cây xanh đô thị **"Gr
 4. `Personal motorbike`
 5. `First aid and logistics`
 
-#### Task 2:
-* **Bài mẫu (28 từ)**:  
+---
+
+#### Task 2 (Câu hoàn chỉnh 20–30 từ):
+* **Band B1 (25 từ)**:  
+  > I love green spaces because they make the air clean and help people relax. I want to help plant trees and take care of them carefully.
+* **Band B2/C (28 từ)**:  
   > I believe urban greenery significantly combats air pollution and enhances city residents' mental well-being. I hope to contribute my physical energy and organizational skills to planting trees effectively.
 
-#### Task 3:
-* **Tin 1 (Lucas — 36 từ)**:  
-  > Hi Lucas! I would be delighted to lead a team. I have previous experience managing volunteer groups for charity runs, so coordinating tool distribution and ensuring safety protocols are followed will be well within my capability.
-* **Tin 2 (Nina — 37 từ)**:  
-  > Hi Nina! We should organize a brief town-hall consultation and distribute informational brochures. Explaining our careful species selection—specifically choosing non-invasive roots that protect foundations—will reassure residents and gain their valuable community support.
-* **Tin 3 (George — 36 từ)**:  
-  > Hi George! In my view, native species must be prioritized because they support local biodiversity, resist indigenous pests, and adapt seamlessly to our climate without disrupting the fragile ecological balance, even if they take longer to mature.
+---
+
+#### Task 3 (Diễn đàn Chat — 30–40 từ/tin):
+
+* **Tin 1 (Lucas — Dẫn dắt nhóm trồng cây)**:
+  * **Band B1 (33 từ)**:  
+    > Hi Lucas! Yes, I can lead a team. I managed volunteers in a school event last year, so I am confident I can divide the work and keep everyone working safely together.
+  * **Band B2/C (36 từ)**:  
+    > Hi Lucas! I would be delighted to lead a team. I have previous experience managing volunteer groups for charity runs, so coordinating tool distribution and ensuring safety protocols are followed will be well within my capability.
+
+* **Tin 2 (Nina — Trấn an người dân)**:
+  * **Band B1 (34 từ)**:  
+    > Hi Nina! We should talk with the neighbors and give them leaflets. We can explain that we choose small trees with safe roots that will not harm their houses or block their light.
+  * **Band B2/C (37 từ)**:  
+    > Hi Nina! We should organize a brief town-hall consultation and distribute informational brochures. Explaining our careful species selection—specifically choosing non-invasive roots that protect foundations—will reassure residents and gain their valuable community support.
+
+* **Tin 3 (George — Cây bản địa hay cây ngoại lai)**:
+  * **Band B1 (33 từ)**:  
+    > Hi George! I think we should only plant native trees. Native plants grow better in our local weather and support birds and insects, even though they might grow a bit slower than imported trees.
+  * **Band B2/C (36 từ)**:  
+    > Hi George! In my view, native species must be prioritized because they support local biodiversity, resist indigenous pests, and adapt seamlessly to our climate without disrupting the fragile ecological balance, even if they take longer to mature.
 
 ---
 
@@ -364,17 +418,35 @@ Bạn là thành viên của câu lạc bộ sách và điện ảnh **"Global P
 4. `English subtitles`
 5. `The Great Gatsby`
 
-#### Task 2:
-* **Bài mẫu (27 từ)**:  
+---
+
+#### Task 2 (Câu hoàn chỉnh 20–30 từ):
+* **Band B1 (25 từ)**:  
+  > I really liked the movie *Dune* adapted from the novel. The visual effects and the music were amazing and made the sci-fi world very exciting.
+* **Band B2/C (27 từ)**:  
   > I thoroughly enjoyed the film adaptation of *Dune*. The breathtaking cinematography, paired with the immersive soundtrack, brought Frank Herbert's complex sci-fi universe to life brilliantly.
 
-#### Task 3:
-* **Tin 1 (Clara — 36 từ)**:  
-  > Hi Clara! I always prioritize reading the book first. Novels offer profound insights into characters' internal monologues and intricate world-building, which allows my imagination to visualize the scenes before the director interprets them on screen.
-* **Tin 2 (Julian — 37 từ)**:  
-  > Hi Julian! Actually, I believe 15 minutes is still far too long for a single speaker. A 3-to-5-minute cap would be much more effective to ensure dynamic interactions and encourage quieter members to share their perspectives comfortably.
-* **Tin 3 (Aisha — 35 từ)**:  
-  > Hi Aisha! I suggest maintaining an alternating balance between both. While 19th-century classics provide profound historical depth and rich prose, contemporary bestsellers tackle relatable modern issues that spark lively, thought-provoking debates among our diverse members.
+---
+
+#### Task 3 (Diễn đàn Chat — 30–40 từ/tin):
+
+* **Tin 1 (Clara — Đọc sách trước hay xem phim trước)**:
+  * **Band B1 (33 từ)**:  
+    > Hi Clara! I always prefer reading the book first. Books have more details and show what characters are thinking, which lets me imagine the story in my mind before watching the movie.
+  * **Band B2/C (36 từ)**:  
+    > Hi Clara! I always prioritize reading the book first. Novels offer profound insights into characters' internal monologues and intricate world-building, which allows my imagination to visualize the scenes before the director interprets them on screen.
+
+* **Tin 2 (Julian — Giới hạn thời gian nói 15 phút)**:
+  * **Band B1 (32 từ)**:  
+    > Hi Julian! I think 15 minutes is still too long for one person. If each person speaks for only 5 minutes, more quiet members will have a chance to share their opinions.
+  * **Band B2/C (37 từ)**:  
+    > Hi Julian! Actually, I believe 15 minutes is still far too long for a single speaker. A 3-to-5-minute cap would be much more effective to ensure dynamic interactions and encourage quieter members to share their perspectives comfortably.
+
+* **Tin 3 (Aisha — Văn học cổ điển hay sách bán chạy hiện đại)**:
+  * **Band B1 (33 từ)**:  
+    > Hi Aisha! We should read both types. Classic books have great historical stories, while modern bestsellers discuss current topics that are very interesting and easy for all members to debate together.
+  * **Band B2/C (35 từ)**:  
+    > Hi Aisha! I suggest maintaining an alternating balance between both. While 19th-century classics provide profound historical depth and rich prose, contemporary bestsellers tackle relatable modern issues that spark lively, thought-provoking debates among our diverse members.
 
 ---
 
