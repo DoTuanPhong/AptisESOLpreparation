@@ -19,6 +19,8 @@ Bộ tài liệu ôn thi **APTIS ESOL (4 kỹ năng)** — cấu trúc đề c�
 | `10_Bai_tap_bo_sung.md` | 50 câu Grammar/Vocab bổ sung nâng cao + bài đọc luyện | Tuần 3–4 |
 | `11_Phrasal_verbs_va_idioms.md` | 50+ Phrasal verbs (kèm cụm 3 từ) + 12 Academic collocations B2 + Idioms + bài kiểm tra | Học dần |
 | `12_Checklist_ngay_thi_va_so_loi_sai.md` | Checklist T-1 & ngày thi, tâm lý phòng thi + mẫu sổ lỗi sai | Từ tuần 2 + đêm trước thi |
+| `13_Luyen_tap_Writing_chuyen_sau.md` | **4 bộ đề Writing full** + Bài mẫu so sánh B1 vs B2/C + 5 bài tập nâng cấp câu | Tuần 3–4 (hoặc ôn 4 tháng) |
+| `14_Luyen_tap_Speaking_chuyen_sau.md` | **Ngân hàng Speaking toàn diện**: 24 câu Part 1, 4 bộ Part 2, 4 bộ Part 3, 4 bài mẫu 2 phút Part 4 | Tuần 2–4 (hoặc ôn 4 tháng) |
 
 ## Tổng quan nhanh APTIS ESOL General
 
